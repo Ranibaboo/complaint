@@ -1,0 +1,601 @@
+complaint_id,text,category,language,timestamp,district,true_priority,true_eta_days,actual_resolution_days,feedback_score
+CMP-00001,Power outage in sector 7 for past 6 hours with no restoration ETA.,Electricity,en,2025-07-03 13:29:34.861368,North,High,1.9,2.1,2
+CMP-00002,There is a major pipe burst on Main Street flooding the road.,Water & Sanitation,en,2025-05-06 07:29:34.861368,South,Medium,7.6,6.9,4
+CMP-00003,Drinking water supplied to our colony is brown and smells foul.,Water & Sanitation,en,2025-07-10 20:29:34.861368,East,Medium,5.4,4.6,2
+CMP-00004,Double taxation notice received for same property.,Taxation,en,2025-12-14 07:29:34.861368,North,Medium,37.3,31.3,4
+CMP-00005,मेरी संपत्ति पर गलत कर लगाया गया है।,Taxation,en,2026-03-26 21:29:34.861368,East,Low,9.3,11.4,2
+CMP-00006,Street crime increased significantly in our neighborhood.,Public Safety,en,2025-07-15 01:29:34.861368,East,Medium,11.8,13.4,2
+CMP-00007,La route principale est pleine de nids-de-poule dangereux.,Roads & Infrastructure,en,2026-03-16 12:29:34.861368,Central,Low,15.9,18.2,2
+CMP-00008,The community health center has been closed for a week with no notice.,Health Services,en,2025-05-25 20:29:34.861368,Central,High,2.0,1.8,5
+CMP-00009,Suspicious activity reported near the abandoned warehouse.,Public Safety,en,2025-08-27 13:29:34.861368,Central,Medium,4.4,5.2,5
+CMP-00010,Street crime increased significantly in our neighborhood.,Public Safety,en,2026-01-08 05:29:34.861368,North,Medium,14.0,17.2,3
+CMP-00011,Road signs are missing near the highway intersection.,Roads & Infrastructure,en,2026-02-22 04:29:34.861368,Central,Medium,13.4,17.2,2
+CMP-00012,"हमारी कॉलोनी में बिजली नहीं है, लोगों को बहुत परेशानी हो रही है।",Electricity,en,2025-09-20 03:29:34.861368,South,High,2.4,1.9,4
+CMP-00013,Bridge on river road is damaged and unsafe for heavy vehicles.,Roads & Infrastructure,en,2026-03-16 06:29:34.861368,Central,High,6.6,5.8,3
+CMP-00014,Sewage is overflowing onto the street near the market area.,Water & Sanitation,en,2025-10-24 23:29:34.861368,South,Medium,2.5,2.3,2
+CMP-00015,Wirings exposed near the school playground posing safety risk.,Electricity,en,2026-01-19 18:29:34.861368,South,High,5.9,7.5,3
+CMP-00016,कारखाने से निकलने वाला धुआं हमारे स्वास्थ्य को नुकसान पहुंचा रहा है।,Environment,en,2025-08-09 07:29:34.861368,Suburban,High,6.0,6.9,5
+CMP-00017,La taxe foncière a été calculée incorrectement pour ma maison.,Taxation,en,2025-08-26 21:29:34.861368,North,High,13.8,11.2,3
+CMP-00018,The community health center has been closed for a week with no notice.,Health Services,en,2025-08-17 16:29:34.861368,North,Low,5.7,4.8,3
+CMP-00019,Tree cutting in protected forest area spotted.,Environment,en,2026-02-09 08:29:34.861368,West,Medium,12.2,14.5,5
+CMP-00020,No doctors available at government hospital for emergency cases.,Health Services,en,2025-11-25 03:29:34.861368,West,Low,4.3,4.9,2
+CMP-00021,"Water meter readings are incorrect, bills are extremely high.",Water & Sanitation,en,2025-06-16 21:29:34.861368,South,High,6.8,7.3,3
+CMP-00022,Illegal liquor shop operating near residential area.,Public Safety,en,2025-05-31 04:29:34.861368,Central,Medium,4.2,3.5,2
+CMP-00023,Il n'y a pas d'électricité dans notre immeuble depuis hier soir.,Electricity,en,2025-08-10 02:29:34.861368,North,Medium,5.4,5.3,5
+CMP-00024,Noise pollution from construction site exceeds limits.,Environment,en,2026-04-14 13:29:34.861368,Central,High,4.5,3.9,4
+CMP-00025,The community health center has been closed for a week with no notice.,Health Services,en,2025-09-29 15:29:34.861368,North,High,2.6,2.7,3
+CMP-00026,There is a major pipe burst on Main Street flooding the road.,Water & Sanitation,en,2025-05-27 11:29:34.861368,South,High,1.1,0.9,3
+CMP-00027,There is a major pipe burst on Main Street flooding the road.,Water & Sanitation,en,2026-01-15 00:29:34.861368,East,Medium,8.6,9.8,4
+CMP-00028,"सरकारी अस्पताल में डॉक्टर नहीं हैं, मरीज परेशान हैं।",Health Services,en,2025-09-23 04:29:34.861368,East,Medium,5.0,4.0,2
+CMP-00029,Il n'y a pas d'électricité dans notre immeuble depuis hier soir.,Electricity,en,2025-10-17 16:29:34.861368,South,Medium,2.2,2.1,5
+CMP-00030,कारखाने से निकलने वाला धुआं हमारे स्वास्थ्य को नुकसान पहुंचा रहा है।,Environment,en,2026-01-17 14:29:34.861368,Suburban,High,10.4,13.2,2
+CMP-00031,"मुख्य सड़क पर बड़े-बड़े गड्ढे हैं, कई दुर्घटनाएं हो चुकी हैं।",Roads & Infrastructure,en,2026-01-30 18:29:34.861368,East,Low,7.1,7.8,4
+CMP-00032,"सरकारी अस्पताल में डॉक्टर नहीं हैं, मरीज परेशान हैं।",Health Services,en,2025-05-18 16:29:34.861368,Suburban,High,1.5,1.8,2
+CMP-00033,Sewage is overflowing onto the street near the market area.,Water & Sanitation,en,2025-09-03 19:29:34.861368,Suburban,High,5.6,6.0,5
+CMP-00034,There is a major pipe burst on Main Street flooding the road.,Water & Sanitation,en,2025-07-08 07:29:34.861368,North,Low,15.0,16.4,3
+CMP-00035,Illegal liquor shop operating near residential area.,Public Safety,en,2025-05-13 01:29:34.861368,South,Low,6.9,7.8,4
+CMP-00036,हमारे मोहल्ले में अवैध शराब की दुकान चल रही है।,Public Safety,en,2025-08-21 19:29:34.861368,South,High,7.8,6.3,4
+CMP-00037,CCTV cameras in public park not working for months.,Public Safety,en,2025-08-27 22:29:34.861368,South,High,6.3,6.2,2
+CMP-00038,Government housing allotment was fraudulently transferred.,Housing,en,2025-10-18 23:29:34.861368,South,Low,66.8,54.2,3
+CMP-00039,Street crime increased significantly in our neighborhood.,Public Safety,en,2025-09-12 01:29:34.861368,Suburban,Medium,1.9,2.2,4
+CMP-00040,There is a major pipe burst on Main Street flooding the road.,Water & Sanitation,en,2026-02-13 22:29:34.861368,North,High,2.6,2.9,4
+CMP-00041,La taxe foncière a été calculée incorrectement pour ma maison.,Taxation,en,2025-11-06 08:29:34.861368,South,Medium,25.5,21.0,5
+CMP-00042,L'approvisionnement en eau est coupé depuis deux jours dans notre quartier.,Water & Sanitation,en,2026-03-29 00:29:34.861368,Central,Medium,1.9,2.2,2
+CMP-00043,कारखाने से निकलने वाला धुआं हमारे स्वास्थ्य को नुकसान पहुंचा रहा है।,Environment,en,2025-11-15 12:29:34.861368,East,Medium,9.8,8.8,5
+CMP-00044,"मुख्य सड़क पर बड़े-बड़े गड्ढे हैं, कई दुर्घटनाएं हो चुकी हैं।",Roads & Infrastructure,en,2025-09-24 23:29:34.861368,South,Medium,25.5,30.4,4
+CMP-00045,Le propriétaire refuse de nous remettre les clés du logement.,Housing,en,2025-12-21 13:29:34.861368,South,Medium,18.3,17.2,4
+CMP-00046,Il n'y a pas d'électricité dans notre immeuble depuis hier soir.,Electricity,en,2025-08-01 18:29:34.861368,North,High,1.8,1.7,5
+CMP-00047,Wirings exposed near the school playground posing safety risk.,Electricity,en,2025-07-31 12:29:34.861368,Suburban,Medium,6.7,7.0,3
+CMP-00048,Large pothole on the main road causing accidents and traffic jams.,Roads & Infrastructure,en,2025-06-16 03:29:34.861368,South,High,15.7,18.9,5
+CMP-00049,L'approvisionnement en eau est coupé depuis deux jours dans notre quartier.,Water & Sanitation,en,2025-06-30 04:29:34.861368,Suburban,High,1.5,1.9,5
+CMP-00050,CCTV cameras in public park not working for months.,Public Safety,en,2025-07-13 13:29:34.861368,West,High,4.1,3.8,3
+CMP-00051,Noise pollution from construction site exceeds limits.,Environment,en,2025-08-22 22:29:34.861368,West,High,6.7,7.8,3
+CMP-00052,Chemical waste being dumped into the lake by a factory.,Environment,en,2025-07-01 18:29:34.861368,South,Medium,12.3,14.1,3
+CMP-00053,Electricity bill is doubled this month without any prior notice.,Electricity,en,2025-11-20 15:29:34.861368,South,Medium,5.9,5.9,2
+CMP-00054,Des chiens errants attaquent les passants dans notre quartier.,Public Safety,en,2025-11-08 03:29:34.861368,Central,Low,6.7,7.0,4
+CMP-00055,Des chiens errants attaquent les passants dans notre quartier.,Public Safety,en,2026-04-05 02:29:34.861368,Suburban,Low,6.4,7.8,3
+CMP-00056,"Water meter readings are incorrect, bills are extremely high.",Water & Sanitation,en,2025-06-04 10:29:34.861368,West,Medium,9.6,11.8,3
+CMP-00057,हमारे इलाके में पिछले दो दिनों से पानी नहीं आ रहा है।,Water & Sanitation,en,2025-10-07 00:29:34.861368,West,Medium,3.8,4.5,5
+CMP-00058,Noise pollution from construction site exceeds limits.,Environment,en,2026-01-23 15:29:34.861368,East,Low,2.8,3.2,2
+CMP-00059,L'approvisionnement en eau est coupé depuis deux jours dans notre quartier.,Water & Sanitation,en,2025-07-09 21:29:34.861368,South,Low,1.5,1.7,3
+CMP-00060,Encroachment on public land near our society.,Housing,en,2026-02-27 09:29:34.861368,Suburban,Low,31.9,37.9,3
+CMP-00061,Illegal garbage dumping near the river is causing serious pollution.,Environment,en,2026-02-11 11:29:34.861368,West,Medium,19.6,24.9,3
+CMP-00062,Il n'y a pas d'électricité dans notre immeuble depuis hier soir.,Electricity,en,2026-04-08 09:29:34.861368,North,Low,9.5,9.2,5
+CMP-00063,"Property tax assessment is wrong, my house is classified incorrectly.",Taxation,en,2025-11-24 05:29:34.861368,North,Medium,18.6,23.8,5
+CMP-00064,Road signs are missing near the highway intersection.,Roads & Infrastructure,en,2026-03-21 22:29:34.861368,Central,Low,20.5,21.2,4
+CMP-00065,Tax payment receipt not received after two months.,Taxation,en,2025-12-08 21:29:34.861368,West,Medium,8.5,8.2,5
+CMP-00066,Tax payment receipt not received after two months.,Taxation,en,2025-09-02 00:29:34.861368,East,Medium,19.2,20.7,3
+CMP-00067,Il n'y a pas d'électricité dans notre immeuble depuis hier soir.,Electricity,en,2025-08-24 12:29:34.861368,West,High,3.2,3.3,2
+CMP-00068,"हमारी कॉलोनी में बिजली नहीं है, लोगों को बहुत परेशानी हो रही है।",Electricity,en,2025-09-26 11:29:34.861368,Central,Medium,7.2,7.5,4
+CMP-00069,Suspicious activity reported near the abandoned warehouse.,Public Safety,en,2025-12-10 22:29:34.861368,East,High,3.3,3.0,3
+CMP-00070,"Property tax assessment is wrong, my house is classified incorrectly.",Taxation,en,2026-04-10 19:29:34.861368,South,Medium,43.0,50.3,4
+CMP-00071,Illegal garbage dumping near the river is causing serious pollution.,Environment,en,2025-10-23 19:29:34.861368,East,High,4.6,5.3,3
+CMP-00072,Illegal garbage dumping near the river is causing serious pollution.,Environment,en,2026-04-14 18:29:34.861368,Suburban,High,7.5,6.4,2
+CMP-00073,Des déchets industriels polluent la rivière locale.,Environment,en,2025-05-18 22:29:34.861368,West,Medium,8.5,10.3,5
+CMP-00074,Landlord has illegally occupied common area of the building.,Housing,en,2025-07-08 18:29:34.861368,Central,Medium,43.4,36.6,3
+CMP-00075,Electricity bill is doubled this month without any prior notice.,Electricity,en,2025-08-16 06:29:34.861368,West,High,4.9,6.1,4
+CMP-00076,Street crime increased significantly in our neighborhood.,Public Safety,en,2025-06-11 20:29:34.861368,Suburban,High,1.1,1.0,2
+CMP-00077,La route principale est pleine de nids-de-poule dangereux.,Roads & Infrastructure,en,2025-04-24 03:29:34.861368,West,Low,6.0,5.7,3
+CMP-00078,Tree cutting in protected forest area spotted.,Environment,en,2025-05-29 11:29:34.861368,South,Medium,18.3,21.8,3
+CMP-00079,Stray dogs attack children near the school every morning.,Public Safety,en,2025-09-05 18:29:34.861368,North,Medium,9.4,8.3,4
+CMP-00080,Des déchets industriels polluent la rivière locale.,Environment,en,2026-04-16 02:29:34.861368,East,Low,18.1,18.4,2
+CMP-00081,Suspicious activity reported near the abandoned warehouse.,Public Safety,en,2025-06-07 21:29:34.861368,Suburban,Medium,4.3,5.6,4
+CMP-00082,Drinking water supplied to our colony is brown and smells foul.,Water & Sanitation,en,2025-09-11 19:29:34.861368,Central,Medium,9.5,10.6,5
+CMP-00083,Wirings exposed near the school playground posing safety risk.,Electricity,en,2026-03-31 17:29:34.861368,South,Medium,4.0,4.0,5
+CMP-00084,Tree cutting in protected forest area spotted.,Environment,en,2026-01-28 15:29:34.861368,West,High,10.5,10.1,4
+CMP-00085,Electricity bill is doubled this month without any prior notice.,Electricity,en,2025-04-23 11:29:34.861368,Central,High,5.1,5.1,3
+CMP-00086,मेरी संपत्ति पर गलत कर लगाया गया है।,Taxation,en,2025-05-18 20:29:34.861368,East,Medium,30.0,37.9,5
+CMP-00087,Landlord has illegally occupied common area of the building.,Housing,en,2025-08-23 12:29:34.861368,South,Low,48.5,52.2,5
+CMP-00088,Il n'y a pas d'électricité dans notre immeuble depuis hier soir.,Electricity,en,2025-12-14 17:29:34.861368,Suburban,High,5.5,5.8,4
+CMP-00089,Des déchets industriels polluent la rivière locale.,Environment,en,2025-08-25 04:29:34.861368,Central,High,12.4,12.3,3
+CMP-00090,"हमारी कॉलोनी में बिजली नहीं है, लोगों को बहुत परेशानी हो रही है।",Electricity,en,2025-10-14 06:29:34.861368,East,High,5.2,4.9,4
+CMP-00091,Government housing allotment was fraudulently transferred.,Housing,en,2025-10-10 07:29:34.861368,Central,Medium,32.7,33.6,4
+CMP-00092,Le dispensaire local est fermé depuis une semaine.,Health Services,en,2025-11-18 15:29:34.861368,East,High,1.4,1.6,5
+CMP-00093,Suspicious activity reported near the abandoned warehouse.,Public Safety,en,2025-07-09 05:29:34.861368,North,High,5.7,6.0,4
+CMP-00094,Wirings exposed near the school playground posing safety risk.,Electricity,en,2025-04-30 13:29:34.861368,South,Low,11.0,13.6,3
+CMP-00095,Wirings exposed near the school playground posing safety risk.,Electricity,en,2026-03-08 12:29:34.861368,West,High,2.0,2.5,5
+CMP-00096,GST refund not processed for past 6 months.,Taxation,en,2026-01-24 15:29:34.861368,Central,Medium,35.4,32.5,4
+CMP-00097,No doctors available at government hospital for emergency cases.,Health Services,en,2026-03-13 12:29:34.861368,North,Medium,1.6,1.4,4
+CMP-00098,The water supply has been cut off in our area for three days. Residents are suffering.,Water & Sanitation,en,2025-10-23 01:29:34.861368,West,Medium,1.7,1.6,5
+CMP-00099,"Footpath near school is completely broken, children are at risk.",Roads & Infrastructure,en,2025-11-04 09:29:34.861368,Suburban,Low,23.3,24.4,3
+CMP-00100,ہمارے علاقے میں ہیضے کی وبا پھیل رہی ہے۔,Health Services,en,2026-03-29 14:29:34.861368,West,High,2.3,2.6,3
+CMP-00101,Wirings exposed near the school playground posing safety risk.,Electricity,en,2025-09-23 10:29:34.861368,West,High,5.9,6.1,4
+CMP-00102,Ambulance service is not responding in our area.,Health Services,en,2025-11-04 08:29:34.861368,East,High,1.0,1.3,4
+CMP-00103,"Water meter readings are incorrect, bills are extremely high.",Water & Sanitation,en,2026-04-09 13:29:34.861368,North,Medium,8.4,10.2,4
+CMP-00104,Expired medicines being distributed at government dispensary.,Health Services,en,2025-08-29 11:29:34.861368,Suburban,Medium,2.1,2.3,2
+CMP-00105,Noise pollution from construction site exceeds limits.,Environment,en,2025-06-28 16:29:34.861368,East,Medium,13.0,15.3,3
+CMP-00106,"Dengue outbreak suspected in our locality, need fumigation immediately.",Health Services,en,2025-10-27 06:29:34.861368,Central,High,3.8,4.6,4
+CMP-00107,Construction of building violating safety norms.,Housing,en,2025-06-20 04:29:34.861368,North,Medium,25.0,29.4,3
+CMP-00108,CCTV cameras in public park not working for months.,Public Safety,en,2025-11-10 14:29:34.861368,East,High,3.5,3.6,4
+CMP-00109,CCTV cameras in public park not working for months.,Public Safety,en,2026-04-02 21:29:34.861368,West,High,3.5,3.9,4
+CMP-00110,No doctors available at government hospital for emergency cases.,Health Services,en,2026-04-15 23:29:34.861368,Suburban,High,2.3,2.0,2
+CMP-00111,हमारे इलाके में पिछले दो दिनों से पानी नहीं आ रहा है।,Water & Sanitation,en,2025-08-21 07:29:34.861368,South,High,1.5,1.5,5
+CMP-00112,Road signs are missing near the highway intersection.,Roads & Infrastructure,en,2026-03-04 03:29:34.861368,East,Medium,25.5,29.2,3
+CMP-00113,Le propriétaire refuse de nous remettre les clés du logement.,Housing,en,2025-06-12 11:29:34.861368,East,High,31.4,26.1,4
+CMP-00114,No doctors available at government hospital for emergency cases.,Health Services,en,2025-06-08 11:29:34.861368,South,High,3.6,3.0,4
+CMP-00115,"Dengue outbreak suspected in our locality, need fumigation immediately.",Health Services,en,2026-01-30 20:29:34.861368,Central,High,1.3,1.6,3
+CMP-00116,Tax payment receipt not received after two months.,Taxation,en,2025-09-10 18:29:34.861368,South,Medium,28.8,34.5,2
+CMP-00117,Drinking water supplied to our colony is brown and smells foul.,Water & Sanitation,en,2025-08-22 08:29:34.861368,East,Low,13.5,12.0,2
+CMP-00118,Road signs are missing near the highway intersection.,Roads & Infrastructure,en,2025-12-22 04:29:34.861368,East,Medium,23.1,23.7,3
+CMP-00119,हमारे इलाके में पिछले दो दिनों से पानी नहीं आ रहा है।,Water & Sanitation,en,2025-05-24 05:29:34.861368,West,Medium,13.5,15.4,5
+CMP-00120,Landlord has illegally occupied common area of the building.,Housing,en,2025-07-06 16:29:34.861368,South,High,14.4,16.0,4
+CMP-00121,हमारे मोहल्ले में अवैध शराब की दुकान चल रही है।,Public Safety,en,2026-02-26 03:29:34.861368,North,Medium,6.9,8.5,3
+CMP-00122,Des chiens errants attaquent les passants dans notre quartier.,Public Safety,en,2025-12-11 02:29:34.861368,West,High,3.8,3.6,4
+CMP-00123,Chemical waste being dumped into the lake by a factory.,Environment,en,2025-12-20 16:29:34.861368,North,High,9.0,7.6,2
+CMP-00124,Tax payment receipt not received after two months.,Taxation,en,2026-02-04 07:29:34.861368,East,Medium,28.5,28.7,5
+CMP-00125,हमारे इलाके में पिछले दो दिनों से पानी नहीं आ रहा है।,Water & Sanitation,en,2026-02-12 06:29:34.861368,South,Medium,5.6,6.3,3
+CMP-00126,"Transformer caught fire near residential area, immediate attention needed.",Electricity,en,2025-09-12 08:29:34.861368,South,High,2.6,3.2,2
+CMP-00127,Illegal garbage dumping near the river is causing serious pollution.,Environment,en,2025-09-28 00:29:34.861368,East,Low,18.4,16.4,3
+CMP-00128,Stray dogs attack children near the school every morning.,Public Safety,en,2025-05-07 16:29:34.861368,Suburban,Low,11.1,11.0,5
+CMP-00129,Tax payment receipt not received after two months.,Taxation,en,2026-02-07 09:29:34.861368,North,Low,40.6,35.6,2
+CMP-00130,"हमारी कॉलोनी में बिजली नहीं है, लोगों को बहुत परेशानी हो रही है।",Electricity,en,2026-02-27 04:29:34.861368,West,Medium,4.8,4.4,2
+CMP-00131,La taxe foncière a été calculée incorrectement pour ma maison.,Taxation,en,2026-02-20 05:29:34.861368,Central,Low,38.6,31.8,5
+CMP-00132,The water supply has been cut off in our area for three days. Residents are suffering.,Water & Sanitation,en,2025-07-01 22:29:34.861368,East,Medium,13.3,11.4,5
+CMP-00133,Illegal liquor shop operating near residential area.,Public Safety,en,2025-08-18 06:29:34.861368,Central,Low,9.5,7.9,2
+CMP-00134,Stray dogs attack children near the school every morning.,Public Safety,en,2025-09-30 08:29:34.861368,West,Medium,2.0,2.3,5
+CMP-00135,Illegal garbage dumping near the river is causing serious pollution.,Environment,en,2025-07-19 09:29:34.861368,West,Medium,20.4,17.2,2
+CMP-00136,Ambulance service is not responding in our area.,Health Services,en,2025-11-10 23:29:34.861368,Suburban,High,2.5,2.3,3
+CMP-00137,"Street lights are not working on the highway, causing accidents.",Electricity,en,2025-10-18 01:29:34.861368,Suburban,Medium,2.7,2.5,3
+CMP-00138,Factory is releasing black smoke causing air pollution.,Environment,en,2026-03-23 16:29:34.861368,South,Low,5.9,6.1,5
+CMP-00139,GST refund not processed for past 6 months.,Taxation,en,2025-12-19 04:29:34.861368,Suburban,Low,27.1,32.5,2
+CMP-00140,मेरी संपत्ति पर गलत कर लगाया गया है।,Taxation,en,2025-05-11 15:29:34.861368,East,Low,28.2,23.6,2
+CMP-00141,Des chiens errants attaquent les passants dans notre quartier.,Public Safety,en,2025-05-14 04:29:34.861368,Central,High,8.0,7.7,5
+CMP-00142,Large pothole on the main road causing accidents and traffic jams.,Roads & Infrastructure,en,2025-10-15 12:29:34.861368,North,Medium,24.9,20.4,5
+CMP-00143,सरकारी मकान का आवंटन गलत तरीके से किया गया।,Housing,en,2025-10-29 23:29:34.861368,West,Medium,15.4,18.3,2
+CMP-00144,"Property tax assessment is wrong, my house is classified incorrectly.",Taxation,en,2025-11-05 23:29:34.861368,East,Low,32.8,31.7,3
+CMP-00145,Double taxation notice received for same property.,Taxation,en,2025-11-08 18:29:34.861368,Central,High,19.8,18.9,5
+CMP-00146,Tax payment receipt not received after two months.,Taxation,en,2026-04-08 06:29:34.861368,North,Medium,38.2,40.3,2
+CMP-00147,Double taxation notice received for same property.,Taxation,en,2025-12-26 20:29:34.861368,South,Low,16.3,14.3,4
+CMP-00148,Power outage in sector 7 for past 6 hours with no restoration ETA.,Electricity,en,2026-03-04 18:29:34.861368,Central,High,5.3,4.6,3
+CMP-00149,Flood water still on road after 5 days of rain.,Roads & Infrastructure,en,2025-08-22 04:29:34.861368,Central,Low,15.4,18.1,5
+CMP-00150,Le dispensaire local est fermé depuis une semaine.,Health Services,en,2025-12-18 20:29:34.861368,East,Medium,5.9,6.1,4
+CMP-00151,हमारे मोहल्ले में अवैध शराब की दुकान चल रही है।,Public Safety,en,2025-08-03 09:29:34.861368,South,Medium,13.6,11.2,5
+CMP-00152,मेरी संपत्ति पर गलत कर लगाया गया है।,Taxation,en,2026-01-11 17:29:34.861368,East,High,20.1,23.7,4
+CMP-00153,सरकारी मकान का आवंटन गलत तरीके से किया गया।,Housing,en,2025-08-14 04:29:34.861368,East,Low,36.2,36.5,5
+CMP-00154,Tax payment receipt not received after two months.,Taxation,en,2025-08-14 14:29:34.861368,East,Low,9.9,12.1,4
+CMP-00155,"Footpath near school is completely broken, children are at risk.",Roads & Infrastructure,en,2025-12-20 12:29:34.861368,South,Low,33.3,34.1,2
+CMP-00156,Power outage in sector 7 for past 6 hours with no restoration ETA.,Electricity,en,2026-01-28 13:29:34.861368,Central,Medium,8.5,7.3,4
+CMP-00157,"सरकारी अस्पताल में डॉक्टर नहीं हैं, मरीज परेशान हैं।",Health Services,en,2026-03-16 09:29:34.861368,West,Medium,2.4,2.1,5
+CMP-00158,L'approvisionnement en eau est coupé depuis deux jours dans notre quartier.,Water & Sanitation,en,2025-04-23 09:29:34.861368,East,High,2.9,3.1,3
+CMP-00159,"Transformer caught fire near residential area, immediate attention needed.",Electricity,en,2026-01-07 06:29:34.861368,Central,Low,6.9,6.9,5
+CMP-00160,"Water meter readings are incorrect, bills are extremely high.",Water & Sanitation,en,2025-05-01 01:29:34.861368,North,High,2.6,2.4,2
+CMP-00161,Tax payment receipt not received after two months.,Taxation,en,2026-03-17 19:29:34.861368,Suburban,Low,32.2,41.6,5
+CMP-00162,"Footpath near school is completely broken, children are at risk.",Roads & Infrastructure,en,2025-12-12 15:29:34.861368,East,Low,28.7,23.6,3
+CMP-00163,Sewage is overflowing onto the street near the market area.,Water & Sanitation,en,2026-01-26 05:29:34.861368,East,High,4.6,5.4,3
+CMP-00164,Chemical waste being dumped into the lake by a factory.,Environment,en,2026-03-24 00:29:34.861368,East,High,1.7,2.0,5
+CMP-00165,Suspicious activity reported near the abandoned warehouse.,Public Safety,en,2025-10-12 19:29:34.861368,West,Medium,13.4,13.2,4
+CMP-00166,Electricity bill is doubled this month without any prior notice.,Electricity,en,2025-07-24 07:29:34.861368,East,Low,7.7,6.6,4
+CMP-00167,Chemical waste being dumped into the lake by a factory.,Environment,en,2025-07-17 12:29:34.861368,West,Medium,15.6,16.0,4
+CMP-00168,Street crime increased significantly in our neighborhood.,Public Safety,en,2025-05-21 16:29:34.861368,Suburban,High,6.8,6.7,3
+CMP-00169,Drinking water supplied to our colony is brown and smells foul.,Water & Sanitation,en,2025-12-02 15:29:34.861368,South,High,5.9,5.4,4
+CMP-00170,La taxe foncière a été calculée incorrectement pour ma maison.,Taxation,en,2025-07-10 11:29:34.861368,West,High,3.8,3.7,2
+CMP-00171,Construction debris blocking road for over two weeks.,Roads & Infrastructure,en,2025-08-27 17:29:34.861368,North,Medium,20.5,21.5,5
+CMP-00172,"हमारी कॉलोनी में बिजली नहीं है, लोगों को बहुत परेशानी हो रही है।",Electricity,en,2025-08-10 09:29:34.861368,East,High,4.4,4.0,3
+CMP-00173,Wirings exposed near the school playground posing safety risk.,Electricity,en,2025-06-06 11:29:34.861368,East,Medium,7.4,8.5,4
+CMP-00174,Noise pollution from construction site exceeds limits.,Environment,en,2026-04-16 10:29:34.861368,South,Low,18.6,19.6,2
+CMP-00175,"Dengue outbreak suspected in our locality, need fumigation immediately.",Health Services,en,2025-10-24 07:29:34.861368,Central,Medium,4.0,4.1,3
+CMP-00176,"Street lights are not working on the highway, causing accidents.",Electricity,en,2025-12-24 06:29:34.861368,West,Medium,10.0,12.1,2
+CMP-00177,Construction debris blocking road for over two weeks.,Roads & Infrastructure,en,2026-04-06 06:29:34.861368,East,Medium,15.1,18.7,3
+CMP-00178,Road signs are missing near the highway intersection.,Roads & Infrastructure,en,2025-06-25 06:29:34.861368,South,Medium,26.4,23.3,4
+CMP-00179,Expired medicines being distributed at government dispensary.,Health Services,en,2025-09-14 16:29:34.861368,East,High,2.5,2.8,4
+CMP-00180,"मुख्य सड़क पर बड़े-बड़े गड्ढे हैं, कई दुर्घटनाएं हो चुकी हैं।",Roads & Infrastructure,en,2026-03-16 19:29:34.861368,Central,Medium,5.5,4.9,4
+CMP-00181,The water supply has been cut off in our area for three days. Residents are suffering.,Water & Sanitation,en,2026-02-11 22:29:34.861368,Suburban,Low,16.0,18.9,5
+CMP-00182,پانی کی سپلائی ہمارے علاقے میں بند ہے۔,Water & Sanitation,en,2026-03-16 23:29:34.861368,West,High,4.9,5.9,5
+CMP-00183,Des déchets industriels polluent la rivière locale.,Environment,en,2025-12-04 03:29:34.861368,West,Low,3.8,3.4,3
+CMP-00184,GST refund not processed for past 6 months.,Taxation,en,2025-10-16 02:29:34.861368,South,Low,53.4,56.5,2
+CMP-00185,Tax payment receipt not received after two months.,Taxation,en,2025-08-26 18:29:34.861368,North,Medium,15.7,14.8,5
+CMP-00186,Illegal liquor shop operating near residential area.,Public Safety,en,2025-10-07 08:29:34.861368,Suburban,High,7.6,6.8,3
+CMP-00187,सरकारी मकान का आवंटन गलत तरीके से किया गया।,Housing,en,2026-01-01 14:29:34.861368,North,Medium,53.6,56.4,3
+CMP-00188,Expired medicines being distributed at government dispensary.,Health Services,en,2026-02-22 10:29:34.861368,Suburban,Low,3.2,3.0,2
+CMP-00189,Electricity bill is doubled this month without any prior notice.,Electricity,en,2025-10-27 02:29:34.861368,East,Low,4.1,4.1,3
+CMP-00190,मेरी संपत्ति पर गलत कर लगाया गया है।,Taxation,en,2025-12-09 07:29:34.861368,East,Low,24.5,21.2,2
+CMP-00191,Street crime increased significantly in our neighborhood.,Public Safety,en,2025-10-26 18:29:34.861368,South,High,3.2,3.4,2
+CMP-00192,Drinking water supplied to our colony is brown and smells foul.,Water & Sanitation,en,2026-01-13 04:29:34.861368,South,High,6.9,6.7,4
+CMP-00193,Road signs are missing near the highway intersection.,Roads & Infrastructure,en,2025-09-23 08:29:34.861368,East,High,13.8,15.9,4
+CMP-00194,Landlord has illegally occupied common area of the building.,Housing,en,2025-11-22 08:29:34.861368,East,Medium,42.7,46.9,4
+CMP-00195,The community health center has been closed for a week with no notice.,Health Services,en,2026-03-11 13:29:34.861368,Central,High,1.2,1.0,3
+CMP-00196,There is a major pipe burst on Main Street flooding the road.,Water & Sanitation,en,2025-11-22 18:29:34.861368,West,Low,8.1,8.1,5
+CMP-00197,Drinking water supplied to our colony is brown and smells foul.,Water & Sanitation,en,2026-03-28 05:29:34.861368,Central,Medium,8.3,7.9,3
+CMP-00198,सरकारी मकान का आवंटन गलत तरीके से किया गया।,Housing,en,2026-04-06 10:29:34.861368,Suburban,Medium,25.8,28.5,3
+CMP-00199,"सरकारी अस्पताल में डॉक्टर नहीं हैं, मरीज परेशान हैं।",Health Services,en,2025-09-21 23:29:34.861368,Suburban,High,1.4,1.6,5
+CMP-00200,La taxe foncière a été calculée incorrectement pour ma maison.,Taxation,en,2025-09-09 23:29:34.861368,North,Low,50.8,63.4,5
+CMP-00201,Tax payment receipt not received after two months.,Taxation,en,2026-04-22 16:29:34.861368,East,Low,19.8,22.3,5
+CMP-00202,Le dispensaire local est fermé depuis une semaine.,Health Services,en,2026-02-04 12:29:34.861368,East,High,1.6,1.4,3
+CMP-00203,The community health center has been closed for a week with no notice.,Health Services,en,2026-03-14 21:29:34.861368,North,High,2.5,2.5,5
+CMP-00204,We are receiving extremely high voltage which damaged our appliances.,Electricity,en,2025-07-12 03:29:34.861368,Suburban,Low,7.1,7.4,3
+CMP-00205,Chemical waste being dumped into the lake by a factory.,Environment,en,2025-06-07 10:29:34.861368,Central,Medium,3.1,3.3,2
+CMP-00206,Road signs are missing near the highway intersection.,Roads & Infrastructure,en,2025-05-11 02:29:34.861368,West,High,4.6,5.8,4
+CMP-00207,The water supply has been cut off in our area for three days. Residents are suffering.,Water & Sanitation,en,2025-10-10 23:29:34.861368,West,Medium,8.8,11.0,3
+CMP-00208,Construction of building violating safety norms.,Housing,en,2025-07-15 13:29:34.861368,West,Low,15.6,18.1,2
+CMP-00209,Double taxation notice received for same property.,Taxation,en,2025-07-21 09:29:34.861368,Suburban,Medium,35.3,42.8,4
+CMP-00210,Electricity bill is doubled this month without any prior notice.,Electricity,en,2025-07-03 05:29:34.861368,East,High,1.6,1.3,5
+CMP-00211,ہمارے علاقے میں ہیضے کی وبا پھیل رہی ہے۔,Health Services,en,2025-09-24 08:29:34.861368,Suburban,High,4.0,3.7,4
+CMP-00212,The community health center has been closed for a week with no notice.,Health Services,en,2025-07-13 02:29:34.861368,Suburban,High,2.3,2.6,4
+CMP-00213,मेरी संपत्ति पर गलत कर लगाया गया है।,Taxation,en,2025-12-22 18:29:34.861368,West,Low,52.0,52.4,5
+CMP-00214,Le dispensaire local est fermé depuis une semaine.,Health Services,en,2025-06-03 06:29:34.861368,West,High,2.7,2.3,2
+CMP-00215,L'approvisionnement en eau est coupé depuis deux jours dans notre quartier.,Water & Sanitation,en,2025-10-07 06:29:34.861368,West,Medium,2.9,3.3,5
+CMP-00216,Wirings exposed near the school playground posing safety risk.,Electricity,en,2026-01-10 03:29:34.861368,West,High,3.0,3.2,4
+CMP-00217,"Water meter readings are incorrect, bills are extremely high.",Water & Sanitation,en,2025-08-12 08:29:34.861368,North,Medium,1.0,1.0,2
+CMP-00218,There is a major pipe burst on Main Street flooding the road.,Water & Sanitation,en,2025-09-16 03:29:34.861368,South,High,4.3,5.1,5
+CMP-00219,La taxe foncière a été calculée incorrectement pour ma maison.,Taxation,en,2025-11-02 02:29:34.861368,North,Medium,41.7,47.0,4
+CMP-00220,We are receiving extremely high voltage which damaged our appliances.,Electricity,en,2025-06-27 13:29:34.861368,South,High,2.7,3.2,4
+CMP-00221,Encroachment on public land near our society.,Housing,en,2025-11-02 21:29:34.861368,South,Medium,29.5,28.7,4
+CMP-00222,No doctors available at government hospital for emergency cases.,Health Services,en,2026-03-02 14:29:34.861368,South,Low,6.0,5.0,2
+CMP-00223,सरकारी मकान का आवंटन गलत तरीके से किया गया।,Housing,en,2025-08-26 13:29:34.861368,North,Medium,53.2,54.2,3
+CMP-00224,Drinking water supplied to our colony is brown and smells foul.,Water & Sanitation,en,2026-02-11 00:29:34.861368,Central,Medium,4.8,4.4,3
+CMP-00225,Ambulance service is not responding in our area.,Health Services,en,2026-02-19 13:29:34.861368,South,Medium,1.4,1.5,2
+CMP-00226,GST refund not processed for past 6 months.,Taxation,en,2025-10-03 12:29:34.861368,West,Medium,36.4,31.8,5
+CMP-00227,Flood water still on road after 5 days of rain.,Roads & Infrastructure,en,2026-04-19 18:29:34.861368,West,Low,10.9,11.8,5
+CMP-00228,Road signs are missing near the highway intersection.,Roads & Infrastructure,en,2026-03-19 16:29:34.861368,West,Low,10.2,8.6,3
+CMP-00229,हमारे इलाके में पिछले दो दिनों से पानी नहीं आ रहा है।,Water & Sanitation,en,2025-05-12 16:29:34.861368,South,Medium,8.9,9.3,4
+CMP-00230,Illegal garbage dumping near the river is causing serious pollution.,Environment,en,2025-06-22 13:29:34.861368,West,Medium,5.6,6.4,3
+CMP-00231,Illegal liquor shop operating near residential area.,Public Safety,en,2025-11-03 04:29:34.861368,Central,High,6.6,6.3,4
+CMP-00232,Le propriétaire refuse de nous remettre les clés du logement.,Housing,en,2025-12-19 00:29:34.861368,South,Low,70.8,67.7,2
+CMP-00233,"Dengue outbreak suspected in our locality, need fumigation immediately.",Health Services,en,2026-02-16 08:29:34.861368,Suburban,Low,5.2,4.9,3
+CMP-00234,Tax payment receipt not received after two months.,Taxation,en,2026-01-03 07:29:34.861368,Suburban,Low,46.0,42.7,5
+CMP-00235,Le propriétaire refuse de nous remettre les clés du logement.,Housing,en,2025-07-17 18:29:34.861368,Suburban,Low,59.0,52.6,2
+CMP-00236,There is a major pipe burst on Main Street flooding the road.,Water & Sanitation,en,2025-04-26 03:29:34.861368,South,High,5.8,4.8,3
+CMP-00237,L'approvisionnement en eau est coupé depuis deux jours dans notre quartier.,Water & Sanitation,en,2026-03-05 10:29:34.861368,Suburban,Medium,5.9,6.7,2
+CMP-00238,"Water meter readings are incorrect, bills are extremely high.",Water & Sanitation,en,2025-09-10 07:29:34.861368,East,Low,9.5,10.0,5
+CMP-00239,Bridge on river road is damaged and unsafe for heavy vehicles.,Roads & Infrastructure,en,2025-08-23 20:29:34.861368,Central,High,10.3,12.4,4
+CMP-00240,Stray dogs attack children near the school every morning.,Public Safety,en,2026-02-05 21:29:34.861368,Suburban,Medium,6.3,6.0,2
+CMP-00241,There is a major pipe burst on Main Street flooding the road.,Water & Sanitation,en,2025-12-21 15:29:34.861368,Suburban,Medium,5.9,6.8,2
+CMP-00242,Le propriétaire refuse de nous remettre les clés du logement.,Housing,en,2025-06-10 06:29:34.861368,North,Medium,24.6,22.3,5
+CMP-00243,Illegal garbage dumping near the river is causing serious pollution.,Environment,en,2025-09-13 07:29:34.861368,Central,High,9.0,8.0,4
+CMP-00244,L'approvisionnement en eau est coupé depuis deux jours dans notre quartier.,Water & Sanitation,en,2026-04-22 02:29:34.861368,North,Medium,10.8,9.5,3
+CMP-00245,Suspicious activity reported near the abandoned warehouse.,Public Safety,en,2025-07-03 12:29:34.861368,Suburban,High,3.2,3.4,4
+CMP-00246,There is a major pipe burst on Main Street flooding the road.,Water & Sanitation,en,2025-10-14 09:29:34.861368,Central,Medium,11.9,15.3,4
+CMP-00247,हमारे इलाके में पिछले दो दिनों से पानी नहीं आ रहा है।,Water & Sanitation,en,2025-08-17 01:29:34.861368,Central,High,4.1,4.2,5
+CMP-00248,"हमारी कॉलोनी में बिजली नहीं है, लोगों को बहुत परेशानी हो रही है।",Electricity,en,2025-06-03 22:29:34.861368,South,High,4.5,5.2,3
+CMP-00249,Street crime increased significantly in our neighborhood.,Public Safety,en,2025-09-27 04:29:34.861368,East,Medium,2.2,1.9,2
+CMP-00250,Road signs are missing near the highway intersection.,Roads & Infrastructure,en,2025-11-16 17:29:34.861368,North,Medium,18.0,17.6,2
+CMP-00251,La taxe foncière a été calculée incorrectement pour ma maison.,Taxation,en,2025-06-05 13:29:34.861368,Central,Low,25.9,28.1,3
+CMP-00252,Illegal liquor shop operating near residential area.,Public Safety,en,2025-12-30 18:29:34.861368,North,Low,5.9,6.0,5
+CMP-00253,Des déchets industriels polluent la rivière locale.,Environment,en,2025-08-27 13:29:34.861368,Suburban,High,5.3,5.8,3
+CMP-00254,Landlord has illegally occupied common area of the building.,Housing,en,2025-11-11 00:29:34.861368,Central,Low,8.8,10.6,4
+CMP-00255,Construction of building violating safety norms.,Housing,en,2026-03-22 09:29:34.861368,South,Medium,50.6,48.6,3
+CMP-00256,Construction of building violating safety norms.,Housing,en,2025-10-02 23:29:34.861368,Suburban,Low,33.7,43.3,3
+CMP-00257,La taxe foncière a été calculée incorrectement pour ma maison.,Taxation,en,2025-10-25 17:29:34.861368,Central,Low,43.7,47.9,3
+CMP-00258,پانی کی سپلائی ہمارے علاقے میں بند ہے۔,Water & Sanitation,en,2025-09-19 12:29:34.861368,North,High,2.2,2.5,3
+CMP-00259,Factory is releasing black smoke causing air pollution.,Environment,en,2025-11-25 02:29:34.861368,North,Medium,4.9,6.3,5
+CMP-00260,हमारे मोहल्ले में अवैध शराब की दुकान चल रही है।,Public Safety,en,2026-04-12 03:29:34.861368,Central,Medium,13.0,15.5,4
+CMP-00261,"Street lights are not working on the highway, causing accidents.",Electricity,en,2025-10-20 19:29:34.861368,Suburban,High,4.2,4.5,5
+CMP-00262,La taxe foncière a été calculée incorrectement pour ma maison.,Taxation,en,2025-08-14 06:29:34.861368,Suburban,Low,10.7,10.9,5
+CMP-00263,Encroachment on public land near our society.,Housing,en,2025-10-15 14:29:34.861368,West,Medium,33.5,31.7,2
+CMP-00264,We are receiving extremely high voltage which damaged our appliances.,Electricity,en,2025-08-06 06:29:34.861368,West,Medium,4.1,4.3,5
+CMP-00265,Construction of building violating safety norms.,Housing,en,2026-04-20 17:29:34.861368,North,Low,11.2,12.6,3
+CMP-00266,"Dengue outbreak suspected in our locality, need fumigation immediately.",Health Services,en,2025-11-27 04:29:34.861368,South,High,1.8,2.0,3
+CMP-00267,Des chiens errants attaquent les passants dans notre quartier.,Public Safety,en,2025-08-02 04:29:34.861368,Central,Low,10.8,10.7,3
+CMP-00268,"सरकारी अस्पताल में डॉक्टर नहीं हैं, मरीज परेशान हैं।",Health Services,en,2025-05-25 08:29:34.861368,North,High,3.5,3.4,3
+CMP-00269,Landlord has illegally occupied common area of the building.,Housing,en,2026-01-18 10:29:34.861368,East,Low,63.3,70.0,2
+CMP-00270,Double taxation notice received for same property.,Taxation,en,2026-04-02 12:29:34.861368,East,Medium,29.7,33.7,4
+CMP-00271,Il n'y a pas d'électricité dans notre immeuble depuis hier soir.,Electricity,en,2026-04-12 18:29:34.861368,Central,Medium,2.6,2.6,3
+CMP-00272,Des chiens errants attaquent les passants dans notre quartier.,Public Safety,en,2026-04-13 10:29:34.861368,South,Medium,9.3,9.7,3
+CMP-00273,Construction debris blocking road for over two weeks.,Roads & Infrastructure,en,2025-10-22 14:29:34.861368,West,High,11.8,10.6,5
+CMP-00274,Le propriétaire refuse de nous remettre les clés du logement.,Housing,en,2025-12-06 05:29:34.861368,South,Medium,29.0,31.4,3
+CMP-00275,Illegal garbage dumping near the river is causing serious pollution.,Environment,en,2025-07-18 04:29:34.861368,Central,Medium,12.2,13.1,2
+CMP-00276,"हमारी कॉलोनी में बिजली नहीं है, लोगों को बहुत परेशानी हो रही है।",Electricity,en,2025-10-27 07:29:34.861368,North,High,5.0,5.4,5
+CMP-00277,Il n'y a pas d'électricité dans notre immeuble depuis hier soir.,Electricity,en,2025-12-08 22:29:34.861368,East,Medium,10.0,10.2,2
+CMP-00278,Le dispensaire local est fermé depuis une semaine.,Health Services,en,2025-10-19 12:29:34.861368,Central,High,2.7,2.4,3
+CMP-00279,Le dispensaire local est fermé depuis une semaine.,Health Services,en,2026-01-19 22:29:34.861368,Central,High,2.7,2.6,4
+CMP-00280,कारखाने से निकलने वाला धुआं हमारे स्वास्थ्य को नुकसान पहुंचा रहा है।,Environment,en,2026-04-04 17:29:34.861368,South,Medium,18.3,23.0,4
+CMP-00281,"Footpath near school is completely broken, children are at risk.",Roads & Infrastructure,en,2025-08-27 11:29:34.861368,West,Low,26.6,23.2,4
+CMP-00282,Des chiens errants attaquent les passants dans notre quartier.,Public Safety,en,2025-06-09 02:29:34.861368,Central,Medium,9.2,10.6,4
+CMP-00283,Le propriétaire refuse de nous remettre les clés du logement.,Housing,en,2025-06-09 13:29:34.861368,West,Medium,7.1,8.7,5
+CMP-00284,Ambulance service is not responding in our area.,Health Services,en,2025-10-04 23:29:34.861368,East,High,2.4,2.6,5
+CMP-00285,GST refund not processed for past 6 months.,Taxation,en,2026-03-09 04:29:34.861368,North,Medium,6.8,8.6,3
+CMP-00286,Le propriétaire refuse de nous remettre les clés du logement.,Housing,en,2025-08-04 12:29:34.861368,South,Low,69.3,60.9,4
+CMP-00287,"Transformer caught fire near residential area, immediate attention needed.",Electricity,en,2026-03-20 19:29:34.861368,North,Medium,4.3,4.8,3
+CMP-00288,Suspicious activity reported near the abandoned warehouse.,Public Safety,en,2025-08-10 05:29:34.861368,North,Low,2.7,3.0,5
+CMP-00289,The water supply has been cut off in our area for three days. Residents are suffering.,Water & Sanitation,en,2025-11-25 12:29:34.861368,South,Medium,11.6,9.7,5
+CMP-00290,"Street lights are not working on the highway, causing accidents.",Electricity,en,2025-09-22 18:29:34.861368,West,Low,5.2,5.8,3
+CMP-00291,Power outage in sector 7 for past 6 hours with no restoration ETA.,Electricity,en,2025-10-19 13:29:34.861368,South,High,1.5,1.9,5
+CMP-00292,No doctors available at government hospital for emergency cases.,Health Services,en,2025-06-25 08:29:34.861368,Suburban,High,1.1,1.1,5
+CMP-00293,Tax payment receipt not received after two months.,Taxation,en,2025-08-28 07:29:34.861368,Central,Low,36.9,43.9,2
+CMP-00294,Factory is releasing black smoke causing air pollution.,Environment,en,2025-11-08 23:29:34.861368,Suburban,Medium,11.7,13.9,3
+CMP-00295,Le propriétaire refuse de nous remettre les clés du logement.,Housing,en,2026-02-20 16:29:34.861368,Central,Low,40.2,52.0,4
+CMP-00296,Road signs are missing near the highway intersection.,Roads & Infrastructure,en,2025-10-27 07:29:34.861368,Suburban,High,11.0,13.0,2
+CMP-00297,There is a major pipe burst on Main Street flooding the road.,Water & Sanitation,en,2025-05-23 02:29:34.861368,Central,Low,4.6,5.1,5
+CMP-00298,Suspicious activity reported near the abandoned warehouse.,Public Safety,en,2026-01-23 09:29:34.861368,South,Medium,9.3,7.8,2
+CMP-00299,"Dengue outbreak suspected in our locality, need fumigation immediately.",Health Services,en,2026-03-13 10:29:34.861368,Suburban,High,2.0,1.9,5
+CMP-00300,The community health center has been closed for a week with no notice.,Health Services,en,2025-06-21 04:29:34.861368,Central,Medium,6.5,6.2,3
+CMP-00301,Power outage in sector 7 for past 6 hours with no restoration ETA.,Electricity,en,2025-07-15 05:29:34.861368,East,High,4.4,3.9,3
+CMP-00302,Tree cutting in protected forest area spotted.,Environment,en,2025-05-08 00:29:34.861368,West,High,10.0,10.6,4
+CMP-00303,Wirings exposed near the school playground posing safety risk.,Electricity,en,2026-01-03 08:29:34.861368,South,Medium,4.2,3.7,2
+CMP-00304,Il n'y a pas d'électricité dans notre immeuble depuis hier soir.,Electricity,en,2025-04-28 21:29:34.861368,North,High,1.0,1.0,3
+CMP-00305,Large pothole on the main road causing accidents and traffic jams.,Roads & Infrastructure,en,2026-03-24 03:29:34.861368,South,Medium,27.7,25.6,4
+CMP-00306,Noise pollution from construction site exceeds limits.,Environment,en,2026-01-05 11:29:34.861368,North,Low,10.9,9.9,2
+CMP-00307,Stray dogs attack children near the school every morning.,Public Safety,en,2025-09-29 00:29:34.861368,North,High,7.4,5.9,3
+CMP-00308,कारखाने से निकलने वाला धुआं हमारे स्वास्थ्य को नुकसान पहुंचा रहा है।,Environment,en,2025-08-25 04:29:34.861368,East,High,9.6,12.5,3
+CMP-00309,"Dengue outbreak suspected in our locality, need fumigation immediately.",Health Services,en,2025-08-20 07:29:34.861368,East,Low,4.2,5.4,2
+CMP-00310,CCTV cameras in public park not working for months.,Public Safety,en,2025-08-06 06:29:34.861368,South,High,3.0,3.1,2
+CMP-00311,"मुख्य सड़क पर बड़े-बड़े गड्ढे हैं, कई दुर्घटनाएं हो चुकी हैं।",Roads & Infrastructure,en,2026-01-14 03:29:34.861368,Suburban,Low,33.4,34.4,2
+CMP-00312,We are receiving extremely high voltage which damaged our appliances.,Electricity,en,2026-02-20 08:29:34.861368,North,High,2.7,3.1,3
+CMP-00313,"सरकारी अस्पताल में डॉक्टर नहीं हैं, मरीज परेशान हैं।",Health Services,en,2025-11-10 12:29:34.861368,Suburban,Medium,2.9,2.8,4
+CMP-00314,No doctors available at government hospital for emergency cases.,Health Services,en,2026-02-15 17:29:34.861368,South,High,1.1,1.0,5
+CMP-00315,La taxe foncière a été calculée incorrectement pour ma maison.,Taxation,en,2025-08-07 04:29:34.861368,East,Low,23.2,21.6,2
+CMP-00316,We are receiving extremely high voltage which damaged our appliances.,Electricity,en,2026-04-18 12:29:34.861368,Central,High,2.2,2.0,4
+CMP-00317,Bridge on river road is damaged and unsafe for heavy vehicles.,Roads & Infrastructure,en,2025-11-11 06:29:34.861368,North,High,17.5,16.3,3
+CMP-00318,"Water meter readings are incorrect, bills are extremely high.",Water & Sanitation,en,2026-01-28 21:29:34.861368,North,High,4.9,4.2,3
+CMP-00319,Power outage in sector 7 for past 6 hours with no restoration ETA.,Electricity,en,2025-08-13 18:29:34.861368,South,Low,9.6,9.5,2
+CMP-00320,Noise pollution from construction site exceeds limits.,Environment,en,2025-08-02 10:29:34.861368,West,Low,25.1,21.2,4
+CMP-00321,Power outage in sector 7 for past 6 hours with no restoration ETA.,Electricity,en,2026-02-10 03:29:34.861368,Suburban,High,1.0,1.0,5
+CMP-00322,Illegal liquor shop operating near residential area.,Public Safety,en,2025-09-09 22:29:34.861368,West,Medium,12.8,10.5,3
+CMP-00323,Des déchets industriels polluent la rivière locale.,Environment,en,2025-05-23 16:29:34.861368,East,Medium,12.5,10.9,3
+CMP-00324,The community health center has been closed for a week with no notice.,Health Services,en,2025-10-23 05:29:34.861368,Central,High,3.4,3.3,4
+CMP-00325,Street crime increased significantly in our neighborhood.,Public Safety,en,2025-08-12 14:29:34.861368,East,Medium,5.1,6.1,5
+CMP-00326,मेरी संपत्ति पर गलत कर लगाया गया है।,Taxation,en,2025-06-12 21:29:34.861368,Suburban,High,26.4,24.6,2
+CMP-00327,Ambulance service is not responding in our area.,Health Services,en,2025-07-19 19:29:34.861368,South,Medium,6.0,7.2,4
+CMP-00328,Sewage is overflowing onto the street near the market area.,Water & Sanitation,en,2026-02-04 20:29:34.861368,West,High,5.0,4.4,2
+CMP-00329,Power outage in sector 7 for past 6 hours with no restoration ETA.,Electricity,en,2026-01-17 05:29:34.861368,North,Medium,3.0,3.8,3
+CMP-00330,Construction debris blocking road for over two weeks.,Roads & Infrastructure,en,2025-10-04 15:29:34.861368,North,High,16.7,18.3,3
+CMP-00331,"Transformer caught fire near residential area, immediate attention needed.",Electricity,en,2026-03-28 02:29:34.861368,Central,High,2.6,2.5,4
+CMP-00332,"Footpath near school is completely broken, children are at risk.",Roads & Infrastructure,en,2026-03-16 05:29:34.861368,Suburban,High,8.9,7.9,4
+CMP-00333,"Dengue outbreak suspected in our locality, need fumigation immediately.",Health Services,en,2025-09-19 18:29:34.861368,South,Medium,5.4,6.9,5
+CMP-00334,Drinking water supplied to our colony is brown and smells foul.,Water & Sanitation,en,2026-03-01 21:29:34.861368,Suburban,Medium,13.0,16.5,3
+CMP-00335,GST refund not processed for past 6 months.,Taxation,en,2025-10-02 19:29:34.861368,Suburban,Low,22.6,27.4,4
+CMP-00336,Landlord has illegally occupied common area of the building.,Housing,en,2025-05-27 01:29:34.861368,East,Low,24.3,28.2,2
+CMP-00337,Des chiens errants attaquent les passants dans notre quartier.,Public Safety,en,2025-11-20 05:29:34.861368,West,High,8.2,8.8,2
+CMP-00338,सरकारी मकान का आवंटन गलत तरीके से किया गया।,Housing,en,2025-07-15 04:29:34.861368,North,Medium,43.4,41.1,4
+CMP-00339,Illegal garbage dumping near the river is causing serious pollution.,Environment,en,2025-10-31 19:29:34.861368,Suburban,Low,6.3,6.8,2
+CMP-00340,मेरी संपत्ति पर गलत कर लगाया गया है।,Taxation,en,2026-04-17 14:29:34.861368,West,High,24.4,26.9,5
+CMP-00341,Large pothole on the main road causing accidents and traffic jams.,Roads & Infrastructure,en,2025-07-29 03:29:34.861368,Suburban,Low,10.3,11.6,4
+CMP-00342,No doctors available at government hospital for emergency cases.,Health Services,en,2025-12-29 18:29:34.861368,North,Low,5.3,4.3,2
+CMP-00343,Noise pollution from construction site exceeds limits.,Environment,en,2025-08-02 17:29:34.861368,North,Medium,13.4,11.9,4
+CMP-00344,Wirings exposed near the school playground posing safety risk.,Electricity,en,2025-11-12 05:29:34.861368,West,High,2.3,1.9,5
+CMP-00345,Construction debris blocking road for over two weeks.,Roads & Infrastructure,en,2025-12-06 15:29:34.861368,East,High,7.8,8.1,3
+CMP-00346,कारखाने से निकलने वाला धुआं हमारे स्वास्थ्य को नुकसान पहुंचा रहा है।,Environment,en,2026-03-29 17:29:34.861368,North,Low,19.6,23.6,5
+CMP-00347,The community health center has been closed for a week with no notice.,Health Services,en,2025-11-23 07:29:34.861368,Suburban,High,3.5,3.8,3
+CMP-00348,Construction of building violating safety norms.,Housing,en,2026-04-22 15:29:34.861368,Central,Low,65.8,56.6,5
+CMP-00349,"Footpath near school is completely broken, children are at risk.",Roads & Infrastructure,en,2025-06-25 15:29:34.861368,West,High,14.9,19.3,5
+CMP-00350,"Dengue outbreak suspected in our locality, need fumigation immediately.",Health Services,en,2025-05-26 16:29:34.861368,West,High,1.5,1.6,4
+CMP-00351,Landlord has illegally occupied common area of the building.,Housing,en,2026-01-15 03:29:34.861368,North,Medium,40.0,35.0,2
+CMP-00352,"Street lights are not working on the highway, causing accidents.",Electricity,en,2025-10-16 03:29:34.861368,East,High,5.3,6.0,5
+CMP-00353,Drinking water supplied to our colony is brown and smells foul.,Water & Sanitation,en,2026-02-28 11:29:34.861368,Suburban,Medium,2.9,2.4,4
+CMP-00354,The community health center has been closed for a week with no notice.,Health Services,en,2025-10-29 14:29:34.861368,East,High,3.9,3.7,5
+CMP-00355,Il n'y a pas d'électricité dans notre immeuble depuis hier soir.,Electricity,en,2025-12-05 00:29:34.861368,East,Low,11.7,12.9,2
+CMP-00356,ہمارے علاقے میں ہیضے کی وبا پھیل رہی ہے۔,Health Services,en,2025-12-27 06:29:34.861368,East,Medium,5.9,6.2,3
+CMP-00357,"हमारी कॉलोनी में बिजली नहीं है, लोगों को बहुत परेशानी हो रही है।",Electricity,en,2026-01-16 08:29:34.861368,North,High,2.8,2.5,3
+CMP-00358,L'approvisionnement en eau est coupé depuis deux jours dans notre quartier.,Water & Sanitation,en,2025-10-24 12:29:34.861368,South,Low,2.0,2.0,5
+CMP-00359,Suspicious activity reported near the abandoned warehouse.,Public Safety,en,2025-08-24 01:29:34.861368,West,High,5.9,5.2,5
+CMP-00360,Double taxation notice received for same property.,Taxation,en,2026-04-09 16:29:34.861368,East,Low,48.9,48.6,3
+CMP-00361,Le dispensaire local est fermé depuis une semaine.,Health Services,en,2025-09-07 10:29:34.861368,West,High,3.0,3.7,2
+CMP-00362,Government housing allotment was fraudulently transferred.,Housing,en,2025-04-26 21:29:34.861368,East,Medium,38.9,45.0,4
+CMP-00363,Des chiens errants attaquent les passants dans notre quartier.,Public Safety,en,2025-08-12 04:29:34.861368,East,High,4.2,4.6,2
+CMP-00364,मेरी संपत्ति पर गलत कर लगाया गया है।,Taxation,en,2025-09-22 11:29:34.861368,North,Medium,29.4,24.5,4
+CMP-00365,Double taxation notice received for same property.,Taxation,en,2026-03-21 23:29:34.861368,South,Low,40.1,42.5,3
+CMP-00366,"Water meter readings are incorrect, bills are extremely high.",Water & Sanitation,en,2025-05-06 10:29:34.861368,West,Medium,9.8,9.1,5
+CMP-00367,Des chiens errants attaquent les passants dans notre quartier.,Public Safety,en,2026-02-08 20:29:34.861368,East,High,5.1,5.8,5
+CMP-00368,मेरी संपत्ति पर गलत कर लगाया गया है।,Taxation,en,2026-03-25 07:29:34.861368,South,Low,14.2,12.1,3
+CMP-00369,Tree cutting in protected forest area spotted.,Environment,en,2025-07-25 11:29:34.861368,East,High,9.9,9.0,3
+CMP-00370,Des déchets industriels polluent la rivière locale.,Environment,en,2025-09-03 08:29:34.861368,East,High,5.0,6.1,5
+CMP-00371,There is a major pipe burst on Main Street flooding the road.,Water & Sanitation,en,2025-06-23 11:29:34.861368,West,Medium,3.5,3.5,3
+CMP-00372,La route principale est pleine de nids-de-poule dangereux.,Roads & Infrastructure,en,2025-12-12 18:29:34.861368,East,Medium,29.7,35.3,5
+CMP-00373,GST refund not processed for past 6 months.,Taxation,en,2025-05-21 14:29:34.861368,West,High,10.5,9.5,3
+CMP-00374,Flood water still on road after 5 days of rain.,Roads & Infrastructure,en,2025-06-28 09:29:34.861368,West,High,14.4,14.4,5
+CMP-00375,Stray dogs attack children near the school every morning.,Public Safety,en,2025-10-30 14:29:34.861368,East,Low,4.3,3.5,2
+CMP-00376,Le dispensaire local est fermé depuis une semaine.,Health Services,en,2025-06-27 17:29:34.861368,West,High,1.8,1.6,2
+CMP-00377,Chemical waste being dumped into the lake by a factory.,Environment,en,2026-01-16 00:29:34.861368,West,Medium,11.9,11.6,5
+CMP-00378,Tax payment receipt not received after two months.,Taxation,en,2025-11-14 14:29:34.861368,South,Low,49.5,57.6,3
+CMP-00379,The community health center has been closed for a week with no notice.,Health Services,en,2025-10-27 12:29:34.861368,Suburban,High,1.2,1.2,4
+CMP-00380,The water supply has been cut off in our area for three days. Residents are suffering.,Water & Sanitation,en,2025-05-02 15:29:34.861368,Suburban,Medium,9.5,9.6,5
+CMP-00381,"हमारी कॉलोनी में बिजली नहीं है, लोगों को बहुत परेशानी हो रही है।",Electricity,en,2026-04-13 11:29:34.861368,Suburban,Medium,2.4,2.3,2
+CMP-00382,कारखाने से निकलने वाला धुआं हमारे स्वास्थ्य को नुकसान पहुंचा रहा है।,Environment,en,2025-06-15 06:29:34.861368,Suburban,Medium,4.6,4.3,2
+CMP-00383,Government housing allotment was fraudulently transferred.,Housing,en,2026-01-14 20:29:34.861368,East,Medium,48.2,45.7,2
+CMP-00384,Government housing allotment was fraudulently transferred.,Housing,en,2025-08-20 14:29:34.861368,North,Medium,32.5,40.7,5
+CMP-00385,Bridge on river road is damaged and unsafe for heavy vehicles.,Roads & Infrastructure,en,2025-06-12 22:29:34.861368,Suburban,High,3.0,3.1,4
+CMP-00386,Des déchets industriels polluent la rivière locale.,Environment,en,2025-05-12 23:29:34.861368,East,Low,20.9,21.2,2
+CMP-00387,Power outage in sector 7 for past 6 hours with no restoration ETA.,Electricity,en,2026-03-19 19:29:34.861368,East,Low,2.7,3.4,4
+CMP-00388,"Transformer caught fire near residential area, immediate attention needed.",Electricity,en,2025-11-14 02:29:34.861368,West,High,1.6,1.9,5
+CMP-00389,Suspicious activity reported near the abandoned warehouse.,Public Safety,en,2025-06-29 12:29:34.861368,Suburban,High,1.9,2.5,3
+CMP-00390,Electricity bill is doubled this month without any prior notice.,Electricity,en,2026-02-08 11:29:34.861368,West,High,3.2,3.5,4
+CMP-00391,Drinking water supplied to our colony is brown and smells foul.,Water & Sanitation,en,2025-11-19 04:29:34.861368,North,Medium,7.3,6.8,4
+CMP-00392,L'approvisionnement en eau est coupé depuis deux jours dans notre quartier.,Water & Sanitation,en,2025-10-13 06:29:34.861368,Central,High,5.8,5.9,3
+CMP-00393,Construction of building violating safety norms.,Housing,en,2025-07-08 07:29:34.861368,Central,Medium,41.0,33.0,3
+CMP-00394,Le propriétaire refuse de nous remettre les clés du logement.,Housing,en,2025-12-30 00:29:34.861368,South,High,6.6,8.5,2
+CMP-00395,Ambulance service is not responding in our area.,Health Services,en,2025-12-14 04:29:34.861368,Central,Medium,2.4,2.0,5
+CMP-00396,Construction of building violating safety norms.,Housing,en,2026-03-22 14:29:34.861368,North,Low,40.0,40.2,2
+CMP-00397,"हमारी कॉलोनी में बिजली नहीं है, लोगों को बहुत परेशानी हो रही है।",Electricity,en,2026-03-24 11:29:34.861368,West,High,3.6,3.5,2
+CMP-00398,ہمارے علاقے میں ہیضے کی وبا پھیل رہی ہے۔,Health Services,en,2026-02-24 05:29:34.861368,Suburban,Medium,5.6,6.5,2
+CMP-00399,Il n'y a pas d'électricité dans notre immeuble depuis hier soir.,Electricity,en,2026-03-12 23:29:34.861368,Central,Low,5.0,5.8,2
+CMP-00400,Flood water still on road after 5 days of rain.,Roads & Infrastructure,en,2025-11-17 17:29:34.861368,East,Low,26.8,24.0,5
+CMP-00401,ہمارے علاقے میں ہیضے کی وبا پھیل رہی ہے۔,Health Services,en,2025-10-12 17:29:34.861368,West,High,1.3,1.6,2
+CMP-00402,Le propriétaire refuse de nous remettre les clés du logement.,Housing,en,2025-06-30 05:29:34.861368,North,Medium,57.7,62.1,5
+CMP-00403,सरकारी मकान का आवंटन गलत तरीके से किया गया।,Housing,en,2026-04-12 08:29:34.861368,South,Medium,55.2,47.0,4
+CMP-00404,Des chiens errants attaquent les passants dans notre quartier.,Public Safety,en,2025-08-27 22:29:34.861368,West,High,7.7,9.9,5
+CMP-00405,"Footpath near school is completely broken, children are at risk.",Roads & Infrastructure,en,2026-01-09 23:29:34.861368,Suburban,Medium,21.9,25.3,3
+CMP-00406,Le dispensaire local est fermé depuis une semaine.,Health Services,en,2025-10-16 11:29:34.861368,South,High,1.6,1.7,4
+CMP-00407,"Transformer caught fire near residential area, immediate attention needed.",Electricity,en,2026-03-30 12:29:34.861368,West,Medium,6.2,7.7,5
+CMP-00408,There is a major pipe burst on Main Street flooding the road.,Water & Sanitation,en,2026-03-31 15:29:34.861368,South,Low,3.5,4.1,3
+CMP-00409,Tree cutting in protected forest area spotted.,Environment,en,2026-04-10 23:29:34.861368,South,Medium,17.9,17.5,5
+CMP-00410,Il n'y a pas d'électricité dans notre immeuble depuis hier soir.,Electricity,en,2025-08-22 06:29:34.861368,Suburban,High,3.6,4.1,2
+CMP-00411,Des chiens errants attaquent les passants dans notre quartier.,Public Safety,en,2026-04-08 00:29:34.861368,Central,Medium,11.2,9.0,4
+CMP-00412,ہمارے علاقے میں ہیضے کی وبا پھیل رہی ہے۔,Health Services,en,2026-04-18 12:29:34.861368,Suburban,High,3.9,4.6,3
+CMP-00413,"सरकारी अस्पताल में डॉक्टर नहीं हैं, मरीज परेशान हैं।",Health Services,en,2025-05-30 19:29:34.861368,South,Medium,6.9,6.8,5
+CMP-00414,कारखाने से निकलने वाला धुआं हमारे स्वास्थ्य को नुकसान पहुंचा रहा है।,Environment,en,2025-08-30 14:29:34.861368,East,Medium,5.1,5.9,3
+CMP-00415,Drinking water supplied to our colony is brown and smells foul.,Water & Sanitation,en,2026-03-09 09:29:34.861368,Suburban,High,5.3,5.5,4
+CMP-00416,"Transformer caught fire near residential area, immediate attention needed.",Electricity,en,2026-01-13 16:29:34.861368,Central,Medium,9.6,9.7,5
+CMP-00417,"Transformer caught fire near residential area, immediate attention needed.",Electricity,en,2025-10-09 00:29:34.861368,East,Medium,2.9,2.6,5
+CMP-00418,There is a major pipe burst on Main Street flooding the road.,Water & Sanitation,en,2026-03-17 09:29:34.861368,Central,Medium,6.8,8.7,4
+CMP-00419,CCTV cameras in public park not working for months.,Public Safety,en,2026-01-24 13:29:34.861368,East,High,3.6,4.5,4
+CMP-00420,Le propriétaire refuse de nous remettre les clés du logement.,Housing,en,2025-07-30 00:29:34.861368,Central,Low,65.5,83.5,3
+CMP-00421,There is a major pipe burst on Main Street flooding the road.,Water & Sanitation,en,2025-08-10 11:29:34.861368,West,Medium,9.2,8.3,5
+CMP-00422,We are receiving extremely high voltage which damaged our appliances.,Electricity,en,2025-05-11 16:29:34.861368,North,Low,8.9,7.9,4
+CMP-00423,Il n'y a pas d'électricité dans notre immeuble depuis hier soir.,Electricity,en,2025-12-09 10:29:34.861368,West,High,2.8,2.7,5
+CMP-00424,Power outage in sector 7 for past 6 hours with no restoration ETA.,Electricity,en,2026-02-15 15:29:34.861368,Suburban,High,3.9,3.8,2
+CMP-00425,Noise pollution from construction site exceeds limits.,Environment,en,2025-09-14 04:29:34.861368,West,Medium,13.5,16.3,2
+CMP-00426,Government housing allotment was fraudulently transferred.,Housing,en,2025-11-09 07:29:34.861368,East,Medium,14.2,13.5,4
+CMP-00427,Drinking water supplied to our colony is brown and smells foul.,Water & Sanitation,en,2026-02-22 02:29:34.861368,Central,Low,1.3,1.2,4
+CMP-00428,Ambulance service is not responding in our area.,Health Services,en,2025-07-03 19:29:34.861368,South,High,3.7,4.1,4
+CMP-00429,No doctors available at government hospital for emergency cases.,Health Services,en,2025-05-20 07:29:34.861368,West,Medium,5.8,5.5,2
+CMP-00430,Illegal garbage dumping near the river is causing serious pollution.,Environment,en,2025-10-09 01:29:34.861368,South,Low,15.6,13.3,2
+CMP-00431,Expired medicines being distributed at government dispensary.,Health Services,en,2026-03-25 23:29:34.861368,Suburban,Medium,3.0,3.2,4
+CMP-00432,La taxe foncière a été calculée incorrectement pour ma maison.,Taxation,en,2025-08-14 12:29:34.861368,Suburban,Low,21.0,19.7,4
+CMP-00433,Construction debris blocking road for over two weeks.,Roads & Infrastructure,en,2025-10-22 23:29:34.861368,West,High,9.3,8.3,2
+CMP-00434,Noise pollution from construction site exceeds limits.,Environment,en,2025-07-31 22:29:34.861368,Suburban,High,11.4,13.3,2
+CMP-00435,"Water meter readings are incorrect, bills are extremely high.",Water & Sanitation,en,2025-05-11 07:29:34.861368,East,High,2.3,2.6,3
+CMP-00436,La taxe foncière a été calculée incorrectement pour ma maison.,Taxation,en,2025-09-17 18:29:34.861368,West,Low,43.1,43.0,2
+CMP-00437,"Dengue outbreak suspected in our locality, need fumigation immediately.",Health Services,en,2025-07-12 19:29:34.861368,Central,High,1.1,1.3,5
+CMP-00438,"Property tax assessment is wrong, my house is classified incorrectly.",Taxation,en,2025-05-24 22:29:34.861368,East,Low,29.4,24.1,3
+CMP-00439,La taxe foncière a été calculée incorrectement pour ma maison.,Taxation,en,2025-05-15 15:29:34.861368,Suburban,Medium,23.2,19.8,4
+CMP-00440,कारखाने से निकलने वाला धुआं हमारे स्वास्थ्य को नुकसान पहुंचा रहा है।,Environment,en,2026-03-23 02:29:34.861368,East,Medium,5.3,5.6,5
+CMP-00441,Ambulance service is not responding in our area.,Health Services,en,2025-12-28 05:29:34.861368,Central,Medium,6.2,6.5,3
+CMP-00442,Government housing allotment was fraudulently transferred.,Housing,en,2025-09-12 20:29:34.861368,South,Low,41.1,36.1,2
+CMP-00443,Ambulance service is not responding in our area.,Health Services,en,2025-12-25 11:29:34.861368,West,High,3.2,2.9,3
+CMP-00444,Stray dogs attack children near the school every morning.,Public Safety,en,2026-02-19 19:29:34.861368,South,Medium,2.7,3.4,3
+CMP-00445,Drinking water supplied to our colony is brown and smells foul.,Water & Sanitation,en,2025-11-16 09:29:34.861368,Central,Medium,3.3,4.1,4
+CMP-00446,Il n'y a pas d'électricité dans notre immeuble depuis hier soir.,Electricity,en,2025-12-24 19:29:34.861368,South,Medium,9.9,10.9,3
+CMP-00447,Factory is releasing black smoke causing air pollution.,Environment,en,2025-12-11 09:29:34.861368,Central,High,5.1,4.7,5
+CMP-00448,Bridge on river road is damaged and unsafe for heavy vehicles.,Roads & Infrastructure,en,2026-01-06 11:29:34.861368,West,Low,20.5,22.6,3
+CMP-00449,सरकारी मकान का आवंटन गलत तरीके से किया गया।,Housing,en,2026-01-20 06:29:34.861368,North,Medium,53.5,55.7,3
+CMP-00450,"Water meter readings are incorrect, bills are extremely high.",Water & Sanitation,en,2025-05-15 12:29:34.861368,Central,Medium,5.8,5.3,5
+CMP-00451,Street crime increased significantly in our neighborhood.,Public Safety,en,2026-04-14 08:29:34.861368,North,High,6.4,5.5,5
+CMP-00452,No doctors available at government hospital for emergency cases.,Health Services,en,2025-11-17 22:29:34.861368,South,Medium,6.3,7.3,2
+CMP-00453,Power outage in sector 7 for past 6 hours with no restoration ETA.,Electricity,en,2025-10-01 03:29:34.861368,East,Medium,2.8,2.5,4
+CMP-00454,Noise pollution from construction site exceeds limits.,Environment,en,2026-03-01 22:29:34.861368,Suburban,Medium,12.7,15.0,5
+CMP-00455,Government housing allotment was fraudulently transferred.,Housing,en,2025-08-29 23:29:34.861368,Central,Medium,36.4,43.2,5
+CMP-00456,Bridge on river road is damaged and unsafe for heavy vehicles.,Roads & Infrastructure,en,2026-04-15 19:29:34.861368,North,High,9.0,9.5,4
+CMP-00457,Drinking water supplied to our colony is brown and smells foul.,Water & Sanitation,en,2025-06-07 18:29:34.861368,West,Medium,9.3,7.8,4
+CMP-00458,Expired medicines being distributed at government dispensary.,Health Services,en,2025-11-05 02:29:34.861368,Central,Low,1.5,1.7,2
+CMP-00459,Flood water still on road after 5 days of rain.,Roads & Infrastructure,en,2026-03-25 06:29:34.861368,East,Medium,8.4,6.9,3
+CMP-00460,Large pothole on the main road causing accidents and traffic jams.,Roads & Infrastructure,en,2025-07-11 16:29:34.861368,East,Medium,20.7,20.2,5
+CMP-00461,हमारे मोहल्ले में अवैध शराब की दुकान चल रही है।,Public Safety,en,2026-04-17 16:29:34.861368,North,Medium,1.2,1.4,4
+CMP-00462,Double taxation notice received for same property.,Taxation,en,2025-12-11 02:29:34.861368,Central,Low,52.2,48.6,5
+CMP-00463,"Street lights are not working on the highway, causing accidents.",Electricity,en,2025-06-21 06:29:34.861368,East,Medium,4.1,4.7,5
+CMP-00464,Government housing allotment was fraudulently transferred.,Housing,en,2025-12-13 11:29:34.861368,West,Medium,57.9,60.3,4
+CMP-00465,Electricity bill is doubled this month without any prior notice.,Electricity,en,2026-04-04 12:29:34.861368,South,High,6.0,6.0,4
+CMP-00466,हमारे इलाके में पिछले दो दिनों से पानी नहीं आ रहा है।,Water & Sanitation,en,2026-04-02 13:29:34.861368,East,Medium,2.2,2.4,3
+CMP-00467,Construction of building violating safety norms.,Housing,en,2025-09-06 19:29:34.861368,Suburban,Medium,54.4,57.1,3
+CMP-00468,Le dispensaire local est fermé depuis une semaine.,Health Services,en,2025-08-03 21:29:34.861368,Central,High,1.3,1.1,2
+CMP-00469,"Street lights are not working on the highway, causing accidents.",Electricity,en,2026-03-02 14:29:34.861368,Central,High,4.2,5.1,4
+CMP-00470,La taxe foncière a été calculée incorrectement pour ma maison.,Taxation,en,2026-02-10 22:29:34.861368,West,High,24.1,31.1,4
+CMP-00471,Illegal liquor shop operating near residential area.,Public Safety,en,2026-01-17 03:29:34.861368,West,High,1.6,1.7,5
+CMP-00472,Flood water still on road after 5 days of rain.,Roads & Infrastructure,en,2025-12-14 00:29:34.861368,Suburban,High,13.1,10.6,3
+CMP-00473,हमारे मोहल्ले में अवैध शराब की दुकान चल रही है।,Public Safety,en,2025-09-01 19:29:34.861368,Central,Low,6.8,6.2,5
+CMP-00474,Double taxation notice received for same property.,Taxation,en,2025-11-23 12:29:34.861368,East,Low,26.3,32.3,4
+CMP-00475,Government housing allotment was fraudulently transferred.,Housing,en,2026-04-08 21:29:34.861368,North,Medium,58.9,70.8,5
+CMP-00476,Illegal liquor shop operating near residential area.,Public Safety,en,2025-07-08 05:29:34.861368,North,Low,16.2,16.4,3
+CMP-00477,La taxe foncière a été calculée incorrectement pour ma maison.,Taxation,en,2026-02-06 15:29:34.861368,West,Low,33.0,37.8,2
+CMP-00478,"सरकारी अस्पताल में डॉक्टर नहीं हैं, मरीज परेशान हैं।",Health Services,en,2025-12-09 13:29:34.861368,East,Medium,4.8,4.7,4
+CMP-00479,"Property tax assessment is wrong, my house is classified incorrectly.",Taxation,en,2026-04-05 09:29:34.861368,South,Medium,19.0,24.5,4
+CMP-00480,Double taxation notice received for same property.,Taxation,en,2025-12-06 16:29:34.861368,West,Medium,24.5,25.3,3
+CMP-00481,Construction debris blocking road for over two weeks.,Roads & Infrastructure,en,2025-11-15 16:29:34.861368,North,Medium,19.5,19.0,4
+CMP-00482,GST refund not processed for past 6 months.,Taxation,en,2026-03-19 02:29:34.861368,East,Low,18.8,22.4,4
+CMP-00483,Le propriétaire refuse de nous remettre les clés du logement.,Housing,en,2025-06-26 13:29:34.861368,South,Low,62.7,79.6,2
+CMP-00484,"Dengue outbreak suspected in our locality, need fumigation immediately.",Health Services,en,2025-12-21 07:29:34.861368,North,Medium,1.6,1.9,2
+CMP-00485,"हमारी कॉलोनी में बिजली नहीं है, लोगों को बहुत परेशानी हो रही है।",Electricity,en,2025-11-07 23:29:34.861368,South,High,1.1,1.3,5
+CMP-00486,"Footpath near school is completely broken, children are at risk.",Roads & Infrastructure,en,2025-05-10 11:29:34.861368,East,Medium,7.6,9.4,5
+CMP-00487,कारखाने से निकलने वाला धुआं हमारे स्वास्थ्य को नुकसान पहुंचा रहा है।,Environment,en,2026-04-15 07:29:34.861368,South,Medium,20.4,22.8,5
+CMP-00488,Chemical waste being dumped into the lake by a factory.,Environment,en,2025-06-07 04:29:34.861368,East,Medium,6.3,6.3,3
+CMP-00489,Illegal garbage dumping near the river is causing serious pollution.,Environment,en,2025-07-01 01:29:34.861368,East,Low,21.0,22.4,5
+CMP-00490,Construction of building violating safety norms.,Housing,en,2025-09-19 09:29:34.861368,South,Low,35.8,38.5,3
+CMP-00491,हमारे मोहल्ले में अवैध शराब की दुकान चल रही है।,Public Safety,en,2026-03-19 02:29:34.861368,West,Medium,4.2,3.9,5
+CMP-00492,"सरकारी अस्पताल में डॉक्टर नहीं हैं, मरीज परेशान हैं।",Health Services,en,2025-09-07 03:29:34.861368,South,Medium,5.5,4.9,4
+CMP-00493,Wirings exposed near the school playground posing safety risk.,Electricity,en,2026-03-07 05:29:34.861368,South,High,2.1,1.7,2
+CMP-00494,Drinking water supplied to our colony is brown and smells foul.,Water & Sanitation,en,2025-06-26 12:29:34.861368,West,High,2.8,2.6,3
+CMP-00495,پانی کی سپلائی ہمارے علاقے میں بند ہے۔,Water & Sanitation,en,2026-01-03 01:29:34.861368,West,Medium,6.5,6.3,3
+CMP-00496,हमारे इलाके में पिछले दो दिनों से पानी नहीं आ रहा है।,Water & Sanitation,en,2025-12-18 19:29:34.861368,South,High,1.2,1.5,2
+CMP-00497,Il n'y a pas d'électricité dans notre immeuble depuis hier soir.,Electricity,en,2025-08-27 13:29:34.861368,North,Medium,9.8,10.1,2
+CMP-00498,ہمارے علاقے میں ہیضے کی وبا پھیل رہی ہے۔,Health Services,en,2025-10-04 19:29:34.861368,Suburban,Medium,6.8,8.0,2
+CMP-00499,Des déchets industriels polluent la rivière locale.,Environment,en,2025-05-19 11:29:34.861368,South,Medium,5.8,5.3,5
+CMP-00500,"Property tax assessment is wrong, my house is classified incorrectly.",Taxation,en,2025-06-23 02:29:34.861368,South,Low,19.3,24.8,5
+CMP-00501,Construction debris blocking road for over two weeks.,Roads & Infrastructure,en,2026-01-02 16:29:34.861368,Suburban,High,5.8,7.3,2
+CMP-00502,Sewage is overflowing onto the street near the market area.,Water & Sanitation,en,2025-06-15 18:29:34.861368,West,Medium,10.1,9.7,4
+CMP-00503,Encroachment on public land near our society.,Housing,en,2025-10-23 13:29:34.861368,South,Low,52.2,65.2,5
+CMP-00504,सरकारी मकान का आवंटन गलत तरीके से किया गया।,Housing,en,2025-07-29 08:29:34.861368,South,Low,52.7,50.7,5
+CMP-00505,Noise pollution from construction site exceeds limits.,Environment,en,2026-01-30 19:29:34.861368,North,High,11.6,11.9,4
+CMP-00506,La taxe foncière a été calculée incorrectement pour ma maison.,Taxation,en,2025-11-03 13:29:34.861368,South,Low,36.6,40.6,4
+CMP-00507,Expired medicines being distributed at government dispensary.,Health Services,en,2026-01-23 02:29:34.861368,South,High,3.0,3.5,3
+CMP-00508,Chemical waste being dumped into the lake by a factory.,Environment,en,2025-06-11 06:29:34.861368,Suburban,Medium,8.1,6.7,3
+CMP-00509,Large pothole on the main road causing accidents and traffic jams.,Roads & Infrastructure,en,2025-06-11 15:29:34.861368,Central,Low,19.3,21.8,4
+CMP-00510,Sewage is overflowing onto the street near the market area.,Water & Sanitation,en,2025-04-28 20:29:34.861368,Suburban,Medium,10.3,13.0,2
+CMP-00511,Encroachment on public land near our society.,Housing,en,2025-11-21 01:29:34.861368,Suburban,Low,43.9,53.2,4
+CMP-00512,There is a major pipe burst on Main Street flooding the road.,Water & Sanitation,en,2025-08-11 06:29:34.861368,North,High,1.2,1.4,5
+CMP-00513,Le dispensaire local est fermé depuis une semaine.,Health Services,en,2026-03-08 19:29:34.861368,Central,High,1.5,1.8,4
+CMP-00514,Encroachment on public land near our society.,Housing,en,2025-07-16 19:29:34.861368,Central,Medium,53.8,56.6,3
+CMP-00515,Construction of building violating safety norms.,Housing,en,2025-10-06 01:29:34.861368,West,High,21.7,26.3,4
+CMP-00516,Le dispensaire local est fermé depuis une semaine.,Health Services,en,2025-08-31 01:29:34.861368,West,Medium,4.3,5.5,2
+CMP-00517,हमारे इलाके में पिछले दो दिनों से पानी नहीं आ रहा है।,Water & Sanitation,en,2025-09-23 14:29:34.861368,East,Medium,7.7,7.0,4
+CMP-00518,हमारे इलाके में पिछले दो दिनों से पानी नहीं आ रहा है।,Water & Sanitation,en,2026-02-09 08:29:34.861368,South,High,4.6,3.8,4
+CMP-00519,"Footpath near school is completely broken, children are at risk.",Roads & Infrastructure,en,2025-08-27 21:29:34.861368,East,Medium,27.0,22.8,5
+CMP-00520,No doctors available at government hospital for emergency cases.,Health Services,en,2025-07-20 05:29:34.861368,Suburban,High,3.5,3.8,4
+CMP-00521,"Water meter readings are incorrect, bills are extremely high.",Water & Sanitation,en,2025-10-11 01:29:34.861368,West,Low,2.1,2.7,2
+CMP-00522,The community health center has been closed for a week with no notice.,Health Services,en,2025-05-19 23:29:34.861368,Central,High,2.9,2.8,3
+CMP-00523,मेरी संपत्ति पर गलत कर लगाया गया है।,Taxation,en,2026-04-02 13:29:34.861368,West,Medium,11.1,13.1,2
+CMP-00524,Ambulance service is not responding in our area.,Health Services,en,2025-06-29 00:29:34.861368,North,Medium,3.4,3.7,2
+CMP-00525,Street crime increased significantly in our neighborhood.,Public Safety,en,2026-04-14 18:29:34.861368,South,Low,9.0,9.7,5
+CMP-00526,Suspicious activity reported near the abandoned warehouse.,Public Safety,en,2026-01-15 21:29:34.861368,South,High,5.0,4.7,5
+CMP-00527,GST refund not processed for past 6 months.,Taxation,en,2026-04-01 03:29:34.861368,West,High,5.2,5.1,4
+CMP-00528,मेरी संपत्ति पर गलत कर लगाया गया है।,Taxation,en,2025-07-18 01:29:34.861368,Central,Medium,35.8,39.8,5
+CMP-00529,L'approvisionnement en eau est coupé depuis deux jours dans notre quartier.,Water & Sanitation,en,2025-06-04 17:29:34.861368,Suburban,Low,7.0,6.5,3
+CMP-00530,Illegal garbage dumping near the river is causing serious pollution.,Environment,en,2025-09-26 04:29:34.861368,West,Medium,17.3,16.7,3
+CMP-00531,"सरकारी अस्पताल में डॉक्टर नहीं हैं, मरीज परेशान हैं।",Health Services,en,2025-07-04 12:29:34.861368,Suburban,High,2.8,2.8,2
+CMP-00532,Factory is releasing black smoke causing air pollution.,Environment,en,2026-04-14 09:29:34.861368,East,Low,7.0,7.2,2
+CMP-00533,Electricity bill is doubled this month without any prior notice.,Electricity,en,2026-03-26 01:29:34.861368,North,High,4.2,4.0,5
+CMP-00534,Ambulance service is not responding in our area.,Health Services,en,2025-10-01 05:29:34.861368,Central,High,3.2,2.9,5
+CMP-00535,The water supply has been cut off in our area for three days. Residents are suffering.,Water & Sanitation,en,2025-10-10 05:29:34.861368,West,Medium,7.9,6.4,4
+CMP-00536,GST refund not processed for past 6 months.,Taxation,en,2026-01-03 22:29:34.861368,North,Low,53.8,66.7,2
+CMP-00537,Factory is releasing black smoke causing air pollution.,Environment,en,2026-03-24 18:29:34.861368,North,Low,22.9,24.3,3
+CMP-00538,Illegal liquor shop operating near residential area.,Public Safety,en,2025-09-29 09:29:34.861368,East,High,3.9,4.2,3
+CMP-00539,La route principale est pleine de nids-de-poule dangereux.,Roads & Infrastructure,en,2026-04-19 06:29:34.861368,South,High,6.8,8.8,3
+CMP-00540,Construction debris blocking road for over two weeks.,Roads & Infrastructure,en,2025-06-21 19:29:34.861368,East,Low,20.9,24.3,4
+CMP-00541,Des chiens errants attaquent les passants dans notre quartier.,Public Safety,en,2026-03-15 13:29:34.861368,East,Medium,10.7,12.7,2
+CMP-00542,"Footpath near school is completely broken, children are at risk.",Roads & Infrastructure,en,2026-03-03 22:29:34.861368,Central,Low,35.5,39.0,3
+CMP-00543,Sewage is overflowing onto the street near the market area.,Water & Sanitation,en,2025-06-30 06:29:34.861368,Central,Low,13.4,15.5,4
+CMP-00544,Road signs are missing near the highway intersection.,Roads & Infrastructure,en,2025-07-29 21:29:34.861368,North,Medium,6.7,7.9,2
+CMP-00545,Des déchets industriels polluent la rivière locale.,Environment,en,2025-08-03 20:29:34.861368,North,Medium,14.8,18.7,5
+CMP-00546,Encroachment on public land near our society.,Housing,en,2025-08-27 03:29:34.861368,West,Medium,31.2,34.4,5
+CMP-00547,La taxe foncière a été calculée incorrectement pour ma maison.,Taxation,en,2026-02-21 07:29:34.861368,Central,Medium,34.7,36.8,5
+CMP-00548,Landlord has illegally occupied common area of the building.,Housing,en,2026-01-23 02:29:34.861368,Suburban,High,12.0,12.9,2
+CMP-00549,"सरकारी अस्पताल में डॉक्टर नहीं हैं, मरीज परेशान हैं।",Health Services,en,2025-09-16 04:29:34.861368,South,Medium,6.3,6.0,2
+CMP-00550,Flood water still on road after 5 days of rain.,Roads & Infrastructure,en,2026-01-03 17:29:34.861368,South,High,9.1,9.1,4
+CMP-00551,Landlord has illegally occupied common area of the building.,Housing,en,2026-04-21 20:29:34.861368,West,Low,45.9,42.5,3
+CMP-00552,"Street lights are not working on the highway, causing accidents.",Electricity,en,2025-10-24 16:29:34.861368,Central,Low,6.1,7.1,3
+CMP-00553,हमारे मोहल्ले में अवैध शराब की दुकान चल रही है।,Public Safety,en,2025-10-11 08:29:34.861368,Suburban,Medium,11.0,9.7,3
+CMP-00554,Large pothole on the main road causing accidents and traffic jams.,Roads & Infrastructure,en,2025-12-06 23:29:34.861368,Suburban,Medium,11.4,9.8,3
+CMP-00555,The community health center has been closed for a week with no notice.,Health Services,en,2025-12-13 05:29:34.861368,West,High,1.5,1.7,5
+CMP-00556,Le dispensaire local est fermé depuis une semaine.,Health Services,en,2025-11-18 04:29:34.861368,North,High,2.3,2.1,4
+CMP-00557,The community health center has been closed for a week with no notice.,Health Services,en,2025-10-17 15:29:34.861368,South,Medium,1.3,1.5,4
+CMP-00558,"Property tax assessment is wrong, my house is classified incorrectly.",Taxation,en,2025-07-22 19:29:34.861368,Suburban,Low,26.0,28.7,3
+CMP-00559,Encroachment on public land near our society.,Housing,en,2025-06-08 23:29:34.861368,East,Medium,56.4,70.4,2
+CMP-00560,CCTV cameras in public park not working for months.,Public Safety,en,2025-06-29 17:29:34.861368,Suburban,High,2.9,2.8,5
+CMP-00561,Le dispensaire local est fermé depuis une semaine.,Health Services,en,2026-03-11 06:29:34.861368,North,High,1.0,1.2,4
+CMP-00562,हमारे मोहल्ले में अवैध शराब की दुकान चल रही है।,Public Safety,en,2026-02-11 09:29:34.861368,East,High,2.6,2.9,5
+CMP-00563,Le propriétaire refuse de nous remettre les clés du logement.,Housing,en,2025-08-20 12:29:34.861368,East,High,32.3,25.9,2
+CMP-00564,Encroachment on public land near our society.,Housing,en,2025-08-07 09:29:34.861368,West,Medium,46.1,37.9,4
+CMP-00565,The community health center has been closed for a week with no notice.,Health Services,en,2025-08-30 16:29:34.861368,East,High,3.1,3.3,4
+CMP-00566,There is a major pipe burst on Main Street flooding the road.,Water & Sanitation,en,2026-02-08 09:29:34.861368,North,Medium,5.4,4.8,4
+CMP-00567,Le propriétaire refuse de nous remettre les clés du logement.,Housing,en,2025-12-24 18:29:34.861368,Suburban,Medium,41.2,51.3,4
+CMP-00568,Le propriétaire refuse de nous remettre les clés du logement.,Housing,en,2026-01-13 23:29:34.861368,Central,High,6.0,6.5,2
+CMP-00569,Expired medicines being distributed at government dispensary.,Health Services,en,2025-10-20 16:29:34.861368,South,High,3.8,4.6,4
+CMP-00570,Suspicious activity reported near the abandoned warehouse.,Public Safety,en,2026-02-27 02:29:34.861368,South,Medium,3.2,3.9,4
+CMP-00571,GST refund not processed for past 6 months.,Taxation,en,2026-01-01 21:29:34.861368,East,Low,25.9,31.5,4
+CMP-00572,"सरकारी अस्पताल में डॉक्टर नहीं हैं, मरीज परेशान हैं।",Health Services,en,2025-05-11 20:29:34.861368,North,Medium,3.2,3.4,5
+CMP-00573,La route principale est pleine de nids-de-poule dangereux.,Roads & Infrastructure,en,2026-01-15 23:29:34.861368,East,Medium,16.1,19.1,2
+CMP-00574,La route principale est pleine de nids-de-poule dangereux.,Roads & Infrastructure,en,2026-04-23 06:29:34.861368,North,High,9.2,8.8,2
+CMP-00575,"Transformer caught fire near residential area, immediate attention needed.",Electricity,en,2026-01-14 11:29:34.861368,Suburban,Medium,1.4,1.1,4
+CMP-00576,Expired medicines being distributed at government dispensary.,Health Services,en,2026-01-20 00:29:34.861368,West,Medium,2.7,2.5,3
+CMP-00577,Illegal garbage dumping near the river is causing serious pollution.,Environment,en,2026-01-10 17:29:34.861368,South,Low,16.6,17.8,4
+CMP-00578,"मुख्य सड़क पर बड़े-बड़े गड्ढे हैं, कई दुर्घटनाएं हो चुकी हैं।",Roads & Infrastructure,en,2025-09-29 09:29:34.861368,East,Medium,7.6,6.3,2
+CMP-00579,Encroachment on public land near our society.,Housing,en,2025-06-06 03:29:34.861368,West,Low,32.8,37.8,5
+CMP-00580,Double taxation notice received for same property.,Taxation,en,2026-04-01 07:29:34.861368,North,Low,15.5,16.8,2
+CMP-00581,Landlord has illegally occupied common area of the building.,Housing,en,2026-04-21 04:29:34.861368,West,Medium,43.3,55.2,3
+CMP-00582,Chemical waste being dumped into the lake by a factory.,Environment,en,2026-03-29 00:29:34.861368,East,Medium,15.3,16.0,2
+CMP-00583,Landlord has illegally occupied common area of the building.,Housing,en,2025-07-18 23:29:34.861368,East,Medium,31.4,33.1,5
+CMP-00584,"Transformer caught fire near residential area, immediate attention needed.",Electricity,en,2025-09-24 07:29:34.861368,West,Medium,1.6,1.8,3
+CMP-00585,"Dengue outbreak suspected in our locality, need fumigation immediately.",Health Services,en,2025-10-13 20:29:34.861368,Suburban,High,2.0,2.4,5
+CMP-00586,मेरी संपत्ति पर गलत कर लगाया गया है।,Taxation,en,2026-03-30 16:29:34.861368,Suburban,Medium,11.9,10.2,5
+CMP-00587,मेरी संपत्ति पर गलत कर लगाया गया है।,Taxation,en,2025-09-27 02:29:34.861368,North,Low,27.4,31.3,5
+CMP-00588,La taxe foncière a été calculée incorrectement pour ma maison.,Taxation,en,2025-08-11 18:29:34.861368,Central,Medium,7.5,8.8,3
+CMP-00589,सरकारी मकान का आवंटन गलत तरीके से किया गया।,Housing,en,2025-12-06 20:29:34.861368,South,Low,47.6,45.2,4
+CMP-00590,Suspicious activity reported near the abandoned warehouse.,Public Safety,en,2025-06-07 08:29:34.861368,North,High,3.3,4.0,4
+CMP-00591,Sewage is overflowing onto the street near the market area.,Water & Sanitation,en,2025-04-23 12:29:34.861368,Central,High,8.1,6.9,4
+CMP-00592,L'approvisionnement en eau est coupé depuis deux jours dans notre quartier.,Water & Sanitation,en,2026-03-09 00:29:34.861368,Suburban,Medium,8.7,8.7,5
+CMP-00593,"Dengue outbreak suspected in our locality, need fumigation immediately.",Health Services,en,2025-11-05 01:29:34.861368,West,Medium,2.1,2.0,3
+CMP-00594,Large pothole on the main road causing accidents and traffic jams.,Roads & Infrastructure,en,2025-12-28 11:29:34.861368,West,Low,4.1,3.5,5
+CMP-00595,Encroachment on public land near our society.,Housing,en,2025-07-24 04:29:34.861368,Central,Medium,29.6,31.9,5
+CMP-00596,Street crime increased significantly in our neighborhood.,Public Safety,en,2025-04-26 08:29:34.861368,West,Medium,6.5,7.5,4
+CMP-00597,हमारे मोहल्ले में अवैध शराब की दुकान चल रही है।,Public Safety,en,2025-05-12 08:29:34.861368,West,High,1.0,0.9,5
+CMP-00598,We are receiving extremely high voltage which damaged our appliances.,Electricity,en,2025-09-13 04:29:34.861368,Central,High,3.4,3.6,2
+CMP-00599,ہمارے علاقے میں ہیضے کی وبا پھیل رہی ہے۔,Health Services,en,2026-03-30 16:29:34.861368,Suburban,High,3.0,3.3,4
+CMP-00600,پانی کی سپلائی ہمارے علاقے میں بند ہے۔,Water & Sanitation,en,2026-02-10 13:29:34.861368,East,Medium,12.8,12.5,4

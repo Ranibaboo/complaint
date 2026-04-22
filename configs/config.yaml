@@ -1,0 +1,55 @@
+# configs/config.yaml
+system:
+  name: "Complaint Auto-Routing System"
+  version: "1.0.0"
+  log_level: "INFO"
+
+paths:
+  data_raw: "data/raw"
+  data_processed: "data/processed"
+  models: "data/models"
+  faiss_index: "data/models/faiss_index.bin"
+  complaints_db: "data/processed/complaints_db.pkl"
+
+embedding:
+  model_name: "sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2"
+  embedding_dim: 384
+  batch_size: 32
+
+audio:
+  whisper_model: "base"          # tiny / base / small / medium / large
+  sample_rate: 16000
+  language: null                 # null = auto-detect
+
+video:
+  frame_interval: 30             # extract every Nth frame
+  max_frames: 10
+
+routing:
+  top_k_officers: 3
+  similarity_metric: "cosine"
+  workload_penalty: 0.1          # penalty per active complaint
+
+priority:
+  model_type: "random_forest"    # logistic_regression / random_forest / xgboost
+  classes: ["Low", "Medium", "High"]
+  class_weights: "balanced"
+
+eta:
+  model_type: "xgboost"          # linear / xgboost
+  min_days: 1
+  max_days: 90
+
+similarity:
+  top_k: 5
+  distance_metric: "cosine"
+
+training:
+  test_size: 0.2
+  val_size: 0.1
+  random_state: 42
+  cv_folds: 5
+
+feedback:
+  enabled: true
+  retrain_threshold: 50          # retrain after N new feedbacks
