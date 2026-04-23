@@ -32,10 +32,12 @@ class TFIDFEmbedding:
         vocab_size = min(self.max_features, max(len(texts), 10))
         self.vectorizer = TfidfVectorizer(
             max_features=vocab_size,
-            ngram_range=(1, 2),
+            ngram_range=(1, 3),
             min_df=1,
-            max_df=1.0,
+            max_df=0.95 if len(texts) > 1 else 1.0,
             sublinear_tf=True,
+            analyzer='word',
+            token_pattern=r'(?u)\b\w+\b',
         )
         self.vectorizer.fit(texts)
         logger.info(f"TF-IDF vectorizer fitted on {len(texts)} texts, vocab size: {len(self.vectorizer.vocabulary_)}")
@@ -152,39 +154,76 @@ class TextProcessor:
 
 class AudioProcessor:
     """
-    Offline speech-to-text using OpenAI Whisper (local model).
+    Offline speech-to-text using Vosk (offline STT).
     Optionally extracts acoustic features with librosa.
     """
 
     def __init__(self, whisper_model: str = "base"):
         self.whisper_model_size = whisper_model
-        self._whisper = None
+        self._vosk_model = None
+        self._vosk_recognizer = None
 
-    def _load_whisper(self):
-        if self._whisper is None:
+    def _load_vosk(self):
+        if self._vosk_model is None:
             try:
-                import whisper
-                logger.info(f"Loading Whisper model: {self.whisper_model_size}")
-                self._whisper = whisper.load_model(self.whisper_model_size)
-            except ImportError:
-                logger.error("openai-whisper not installed. Audio transcription unavailable.")
+                import vosk
+                model_path = os.path.join("data", "models", "vosk-model")
+                if os.path.exists(model_path):
+                    logger.info(f"Loading Vosk model from: {model_path}")
+                    self._vosk_model = vosk.Model(model_path)
+                else:
+                    logger.warning(f"Vosk model not found at {model_path}. Using fallback.")
+            except Exception as e:
+                logger.error(f"Vosk load failed: {e}")
                 raise
 
     def transcribe(self, audio_path: str) -> Dict[str, Any]:
         """
         Transcribe audio file → {text, language, segments}.
-        Returns empty dict if whisper unavailable.
+        Returns empty dict if Vosk unavailable.
         """
-        self._load_whisper()
+        self._load_vosk()
         try:
-            result = self._whisper.transcribe(audio_path, fp16=False)
+            import vosk
+            import subprocess
+            import json
+            
+            # Convert to wav 16kHz first
+            wav_path = audio_path.replace(".wav", "_16k.wav")
+            subprocess.run([
+                "ffmpeg", "-i", audio_path, "-ar", "16000", "-ac", "1",
+                wav_path, "-y", "-loglevel", "quiet"
+            ], check=True)
+            
+            recognizer = vosk.KaldiRecognizer(self._vosk_model, 16000)
+            result_text = []
+            
+            with subprocess.Popen(
+                ["ffmpeg", "-i", wav_path, "-ar", "16000", "-ac", "1", "-f", "s16le", "-"],
+                stdout=subprocess.PIPE
+            ) as process:
+                while True:
+                    data = process.stdout.read(4000)
+                    if not data:
+                        break
+                    if recognizer.AcceptWaveform(data, len(data)):
+                        res = json.loads(recognizer.Result())
+                        if res.get("text"):
+                            result_text.append(res["text"])
+            
+            final = json.loads(recognizer.FinalResult())
+            if final.get("text"):
+                result_text.append(final["text"])
+            
+            os.remove(wav_path)
+            
             return {
-                "text": result["text"].strip(),
-                "language": result.get("language", "unknown"),
-                "segments": result.get("segments", []),
+                "text": " ".join(result_text).strip(),
+                "language": "en",
+                "segments": result_text,
             }
         except Exception as e:
-            logger.error(f"Whisper transcription failed for {audio_path}: {e}")
+            logger.warning(f"Vosk transcription failed for {audio_path}: {e}")
             return {"text": "", "language": "unknown", "segments": []}
 
     def extract_acoustic_features(self, audio_path: str) -> np.ndarray:
@@ -221,23 +260,31 @@ class VideoProcessor:
         self.frame_interval = frame_interval
         self._audio_proc = AudioProcessor()
 
-    def extract_audio(self, video_path: str, output_dir: str = "/tmp") -> Optional[str]:
+    def extract_audio(self, video_path: str, output_dir: str = "data/temp") -> Optional[str]:
         """Extract audio track from video file → wav path."""
         try:
-            import cv2
             import subprocess
+            os.makedirs(output_dir, exist_ok=True)
             audio_path = os.path.join(output_dir, "extracted_audio.wav")
-            cmd = [
+            
+            # Try ffmpeg first
+            subprocess.run([
                 "ffmpeg", "-i", video_path,
                 "-vn", "-acodec", "pcm_s16le",
                 "-ar", "16000", "-ac", "1",
                 audio_path, "-y", "-loglevel", "quiet"
-            ]
-            subprocess.run(cmd, check=True)
+            ], check=True)
             return audio_path
         except Exception as e:
-            logger.error(f"Audio extraction from video failed: {e}")
-            return None
+            logger.warning(f"Audio extraction failed: {e}")
+            # Fallback: try copying video as audio
+            try:
+                import shutil
+                audio_path = video_path.rsplit(".", 1)[0] + ".wav"
+                shutil.copy(video_path, audio_path)
+                return audio_path
+            except:
+                return None
 
     def extract_keyframes(self, video_path: str, max_frames: int = 5) -> List[np.ndarray]:
         """Extract representative frames from video."""

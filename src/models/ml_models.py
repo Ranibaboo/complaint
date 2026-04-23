@@ -351,8 +351,185 @@ class SimilaritySearcher:
 
 
 # ─────────────────────────────────────────────
-# Routing Engine
+# Department Classifier
 # ─────────────────────────────────────────────
+
+class DepartmentClassifier:
+    """
+    Classifies complaint into department (Water, Electricity, Roads, etc.)
+    Uses TF-IDF + keyword matching for accurate lightweight classification.
+    """
+
+    DEPARTMENT_KEYWORDS = {
+        "Water & Sanitation": [
+            "water", "supply", "pipeline", "leak", "drainage", "sewage", "tanker",
+            "drinking", "waterlogged", "overflow", "blocked drain", "no water",
+            "low water", "dirty water", "smell", "sewer", "garbage", "dustbin",
+            "waste", "collection", "sweeping", "clean", "public toilet",
+        ],
+        "Electricity": [
+            "electricity", "power", "light", "electric", "generator", "transformer",
+            "wire", "cable", "connection", "meter", "bill", "voltage", "outage",
+            "pole", "pylon", "streetlight", "dark", "no power", "load shedding",
+            "short circuit", "spark", "burning", "electrocut", "danger",
+        ],
+        "Roads & Infrastructure": [
+            "road", "pothole", "road", "highway", "bridge", "footpath", "sidewalk",
+            "drain", "culvert", "traffic", "signal", "sign", "roundabout",
+            "median", "guardrail", "speed breaker", "bumper", "crack", "broken",
+            "construction", "digging", "roadblock", "closure", "markings", "zebra",
+        ],
+        "Health Services": [
+            "hospital", "clinic", "doctor", "medicine", "vaccine", "health",
+            "medical", "disease", "dengue", "malaria", "fever", "illness",
+            "outbreak", "epidemic", "sanitation", "toilet", "wash", "hygiene",
+            "mosquito", "cleanliness", "stagnant water", "pool",
+        ],
+        "Environment": [
+            "tree", "park", "garden", "forest", "air", "pollution", "smoke",
+            "noise", "barking", "dog", "animal", "bird", "noise", "park",
+            "nuisance", "dust", "construction noise", " loudspeaker",
+            "illegal", "encroachment", "parking", "vendor", "hawker",
+        ],
+        "Public Safety": [
+            "police", "crime", "theft", "accident", "fire", "safety", "security",
+            "guard", "vandalism", "attack", "robbery", "stray", "missing",
+            "child", "women safety", "traffic accident", "collision", "injury",
+        ],
+        "Fire Services": [
+            "fire", "burning", "fire alarm", "fire brigade", "blaze",
+            "flames", "smoke", "evacuation", "inferno",
+        ],
+        "Emergency Services": [
+            "emergency", "ambulance", "rescue", "injured", "accident",
+            "trapped", "casualty", "victim", "life threatening",
+        ],
+        "Parks & Gardens": [
+            "park", "bench", "garden", "tree", "trimming", "plants",
+            "greenery", "lawn", "grass", "landscaping",
+        ],
+        "Municipal Administration": [
+            "municipal", "name board", "signage", "board", "certificate",
+            "document", "office", "administration", "RTI",
+        ],
+    }
+
+    def __init__(self):
+        self.model = None
+        self.tfidf = None
+        self.label_encoder = LabelEncoder()
+        self._is_trained = False
+        self.vectorizer = None
+        self.label_encoder.fit(list(self.DEPARTMENT_KEYWORDS.keys()))
+    
+    @property
+    def AVAILABLE_DEPARTMENTS(self):
+        return list(self.DEPARTMENT_KEYWORDS.keys())
+
+    def _extract_keywords_features(self, texts: List[str]) -> np.ndarray:
+        X = np.zeros((len(texts), len(self.DEPARTMENT_KEYWORDS)), dtype=np.float32)
+        dept_list = list(self.DEPARTMENT_KEYWORDS.keys())
+        
+        for i, text in enumerate(texts):
+            text_lower = text.lower()
+            words = set(text_lower.replace(",", " ").replace(".", " ").split())
+            for j, dept in enumerate(dept_list):
+                keywords = self.DEPARTMENT_KEYWORDS[dept]
+                score = sum(1 for kw in keywords if kw in text_lower)
+                if score > 0:
+                    X[i, j] = score
+        return X
+
+    def train(self, X_texts: List[str], y: List[str], 
+             X_additional: Optional[np.ndarray] = None) -> Dict[str, Any]:
+        """Train department classifier using keyword extraction + optional TF-IDF."""
+        from sklearn.feature_extraction.text import TfidfVectorizer
+        
+        self.label_encoder.fit(list(self.DEPARTMENT_KEYWORDS.keys()))
+        y_enc = self.label_encoder.transform(y)
+        
+        keyword_features = self._extract_keywords_features(X_texts)
+        
+        self.vectorizer = TfidfVectorizer(
+            max_features=500, ngram_range=(1, 2), min_df=2
+        )
+        tfidf_features = self.vectorizer.fit_transform(X_texts).toarray()
+        
+        if X_additional is not None:
+            full_X = np.hstack([keyword_features, tfidf_features, X_additional])
+        else:
+            full_X = np.hstack([keyword_features, tfidf_features])
+        
+        X_train, X_test, y_train, y_test = train_test_split(
+            full_X, y_enc, test_size=0.2, random_state=42, stratify=y_enc
+        )
+        
+        self.model = RandomForestClassifier(
+            n_estimators=150,
+            max_depth=15,
+            class_weight="balanced",
+            random_state=42,
+            n_jobs=-1,
+        )
+        self.model.fit(X_train, y_train)
+        self._is_trained = True
+        
+        y_pred = self.model.predict(X_test)
+        
+        metrics = {
+            "accuracy": accuracy_score(y_test, y_pred),
+            "precision": precision_score(y_test, y_pred, average="macro", zero_division=0),
+            "recall": recall_score(y_test, y_pred, average="macro", zero_division=0),
+            "f1": f1_score(y_test, y_pred, average="macro", zero_division=0),
+        }
+        
+        return metrics
+
+    def predict(self, texts: List[str], 
+                X_additional: Optional[np.ndarray] = None) -> Tuple[List[str], np.ndarray]:
+        """Predict departments for texts."""
+        if not self._is_trained:
+            raise RuntimeError("Model not trained.")
+        
+        keyword_features = self._extract_keywords_features(texts)
+        tfidf_features = self.vectorizer.transform(texts).toarray()
+        
+        if X_additional is not None:
+            full_X = np.hstack([keyword_features, tfidf_features, X_additional])
+        else:
+            full_X = np.hstack([keyword_features, tfidf_features])
+        
+        y_enc = self.model.predict(full_X)
+        probs = self.model.predict_proba(full_X)
+        labels = self.label_encoder.inverse_transform(y_enc).tolist()
+        return labels, probs
+
+    def predict_single(self, text: str, 
+                     X_additional: Optional[np.ndarray] = None) -> Tuple[str, float]:
+        """Predict department for single text."""
+        labels, probs = self.predict([text], X_additional)
+        label = labels[0]
+        confidence = float(probs[0].max())
+        return label, confidence
+
+    def save(self, path: str):
+        Path(path).parent.mkdir(parents=True, exist_ok=True)
+        joblib.dump({
+            "model": self.model,
+            "vectorizer": self.vectorizer,
+            "label_encoder": self.label_encoder,
+        }, path)
+        logger.info(f"DepartmentClassifier saved → {path}")
+
+    @classmethod
+    def load(cls, path: str) -> "DepartmentClassifier":
+        data = joblib.load(path)
+        obj = cls()
+        obj.model = data["model"]
+        obj.vectorizer = data["vectorizer"]
+        obj.label_encoder = data["label_encoder"]
+        obj._is_trained = True
+        return obj
 
 class RoutingEngine:
     """
@@ -374,17 +551,26 @@ class RoutingEngine:
     def rank_officers(
         self,
         complaint_embedding: np.ndarray,
-        officers: List,  # List[Officer]
+        officers: List,
         top_k: int = 3,
+        department_filter: Optional[str] = None,
     ) -> List[Dict]:
         """
         Score and rank officers for a given complaint.
         Returns list of dicts sorted by adjusted score (descending).
+        
+        If department_filter is provided, only include officers from that department.
         """
         scored = []
         for officer in officers:
             if officer.embedding is None:
                 continue
+            
+            # Department filtering
+            if department_filter:
+                if officer.department.value != department_filter:
+                    continue
+            
             if not officer.is_available:
                 continue
 

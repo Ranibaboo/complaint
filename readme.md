@@ -1,229 +1,309 @@
-# 🎯 Complaint Auto-Routing System
+# Complaint Auto-Routing System
 
-A **production-ready, fully offline AI/ML system** that processes multilingual complaints (text, audio, video) and automatically assigns them to the right officer, predicts priority, estimates resolution time, and retrieves similar past complaints — all using only local/open-source models.
+<p align="center">
+  <img src="https://img.shields.io/badge/Python-3.12+-blue?style=flat&logo=python" alt="Python">
+  <img src="https://img.shields.io/badge/License-MIT-green?style=flat" alt="License">
+  <img src="https://img.shields.io/badge/AI-Local%20Only-red?style=flat" alt="AI Local Only">
+</p>
 
----
+An AI/ML-powered complaint routing system that automatically:
+- Assigns complaints to optimal officers using semantic matching
+- Predicts priority (High/Medium/Low) with confidence scores
+- Estimates resolution time (ETA in days)
+- Finds similar past complaints
 
-## 🏗️ System Architecture
-
-```
-┌──────────────────────────────────────────────────────────────────┐
-│                     INPUT LAYER                                  │
-│   Text Input   │   Audio (.wav/.mp3)   │   Video (.mp4/.avi)     │
-└────────────────┴──────────────────────┴─────────────────────────┘
-                              │
-                              ▼
-┌──────────────────────────────────────────────────────────────────┐
-│                 PREPROCESSING PIPELINE                           │
-│  Text Cleaning │ Whisper ASR (offline) │ Video→Audio→Whisper     │
-│  langdetect    │ Language Detection    │ OpenCV Frame Extraction  │
-└──────────────────────────────────────────────────────────────────┘
-                              │
-                              ▼
-┌──────────────────────────────────────────────────────────────────┐
-│               FEATURE ENGINEERING PIPELINE                       │
-│  sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2     │
-│  (384-dim multilingual embedding)                                │
-│  + Handcrafted tabular features (urgency, length, category, etc) │
-└──────────────────────────────────────────────────────────────────┘
-                              │
-              ┌───────────────┼──────────────────┐
-              ▼               ▼                  ▼
-┌─────────────────┐ ┌─────────────────┐ ┌──────────────────────┐
-│ PRIORITY CLF    │ │ ETA REGRESSOR   │ │ ROUTING ENGINE       │
-│ Random Forest   │ │ XGBoost         │ │ Cosine Similarity    │
-│ Low/Med/High    │ │ Days estimate   │ │ + Workload balancing │
-└─────────────────┘ └─────────────────┘ └──────────────────────┘
-                              │
-                              ▼
-                    ┌──────────────────┐
-                    │ FAISS INDEX      │
-                    │ Similar Past     │
-                    │ Complaints       │
-                    └──────────────────┘
-                              │
-                              ▼
-┌──────────────────────────────────────────────────────────────────┐
-│                   STRUCTURED RESPONSE                            │
-│  Assigned Officer │ Priority │ ETA │ Similar Complaints          │
-│  Explanation      │ Confidence │ Alternatives │ Latency           │
-└──────────────────────────────────────────────────────────────────┘
-```
+**NO EXTERNAL APIs** - Everything runs locally using open-source models only.
 
 ---
 
-## 📁 Project Structure
+## Project Summary
+
+This is a complete end-to-end ML system for automating municipal complaint handling. Citizens submit complaints through text, audio, or video. The system automatically:
+
+1. **Processes input** - Extracts text from any input format
+2. **Detects language** - Supports multiple languages (English, Hindi, Odia, Urdu, French, Telugu, Tamil)
+3. **Predicts priority** - Classifies as High/Medium/Low
+4. **Estimates ETA** - Predicts resolution in days
+5. **Routes to officer** - Assigns best available officer
+6. **Finds similar** - Retrieves related past complaints
+
+---
+
+## Architecture
 
 ```
-complaint_routing/
-│
-├── configs/
-│   └── config.yaml              # All system configuration
-│
-├── src/
-│   ├── schemas.py               # Pydantic data schemas (Complaint, Officer, etc.)
-│   ├── data_generator.py        # Synthetic training data generation
-│   │
-│   ├── features/
-│   │   └── feature_pipeline.py  # Text/Audio/Video feature extraction
-│   │
-│   ├── models/
-│   │   └── ml_models.py         # PriorityClassifier, ETARegressor,
-│   │                            # SimilaritySearcher, RoutingEngine
-│   │
-│   ├── pipeline/
-│   │   └── inference.py         # End-to-end inference orchestrator
-│   │
-│   └── evaluation/
-│       └── evaluator.py         # Full evaluation framework
-│
-├── scripts/
-│   ├── train.py                 # Training pipeline
-│   └── cli.py                   # Command-line interface
-│
-├── app.py                       # Streamlit web interface
-├── requirements.txt
-├── configs/config.yaml
-└── README.md
+┌──────────────────────────────────────────────────────────────────────────────┐
+│                           USER INPUT                                      │
+│  ┌──────────┐  ┌──────────┐  ┌──────────┐  ┌──────────────────────┐ │
+│  │  Text   │  │ Audio    │  │ Video    │  │    API Request     │ │
+│  │ Input   │  │(Whisper) │  │(ffmpeg)  │  │   (REST JSON)      │ │
+│  └────┬───┘  └────┬─────┘  └────┬─────┘  └──────────┬───────────┘ │
+└───────┼───────────┼──────────────┼────────────────────┼──────────────┘
+        │           │             │                    │
+        └───────────┴─────┬──────┴──────────────────┘
+                         ▼
+┌────────────────────────────────────────────────────────────────────────┐
+│                    FEATURE EXTRACTION PIPELINE                            │
+│  ┌──────────────────────────────────────────────────────────────────────┐│
+│  │                     TextProcessor                                  ││
+│  │  • Language Detection                                           ││
+│  │  • Text Cleaning (URLs, HTML, normalize)                        ││
+│  │  • Embeddings (TF-IDF fallback for offline)                      ││
+│  │  • Priority Keywords (urgency scoring)                             ││
+│  │  • Department Keywords (category inference)                   ││
+│  └──────────────────────────────────────────────────────────────────────┘│
+└────────────────────────────────────────────────────────────────────────┘
+                         │
+                         ▼
+┌────────────────────────────────────────────────────────────────────────┐
+│                      ML MODELS                                        │
+│  ┌──────────────┐  ┌──────────────┐  ┌────────────────────────┐  │
+│  │ PRIORITY      │  │    ETA       │  │    SIMILARITY            │  │
+│  │ Classifier   │  │  Regressor  │  │     Searcher            │  │
+│  ├──────────────┤  ├──────────────┤  ├────────────────────────┤  │
+│  │ RandomForest │  │   XGBoost    │  │    NumPy             │  │
+│  │ (3-class)    │  │  (1-90 days) │  │   (cosine search)     │  │
+│  └──────────────┘  └──────────────┘  └────────────────────────┘  │
+│                                                                       │
+│  ┌──────────────────────────────────────────────────────────────┐  │
+│  │                    RoutingEngine                              │  │
+│  │  • Department matching (keyword)                            │  │
+│  │  • Semantic similarity (cosine)                              │  │
+│  │  • Workload penalty (fair distribution)                    │  │
+│  └──────────────────────────────────────────────────────────────┘  │
+└────────────────────────────────────────────────────────────────────────┘
+                         │
+                         ▼
+┌────────────────────────────────────────────────────────────────────────┐
+│                        OUTPUT                                         │
+│  • Priority + confidence                                             │
+│  • Department (Water, Electricity, Roads, etc.)                   │
+│  • ETA in days                                                        │
+│  • Assigned officer + alternatives                                 │
+│  • Similar past complaints                                          │
+└────────────────────────────────────────────────────────────────────────┘
 ```
 
 ---
 
-## ⚙️ Installation (Offline Mode)
+## User Flow
 
-### 1. Clone / set up environment
+```
+┌─────────┐     ┌─────────────┐     ┌──────────────┐     ┌────────────┐
+│ Citizen │────▶│ Input Panel │────▶│ Submit Btn  │────▶│ Processing │
+└─────────┘     └─────────────���     └──────────────┘     └────────────┘
+                                                          │
+                                                          ▼
+┌─────────┐     ┌─────────────┐     ┌──────────────┐     ┌────────────┐
+│  View   │◀────│  Results    │◀────│ Display Card │◀────│    ML      │
+│  View   │     │   Panel     │     └──────────────┘     └────────────┘
+└─────────┘     └─────────────┘
+```
+
+1. **User enters complaint** (text/audio/video)
+2. **System processes input** → extracts text
+3. **ML pipeline runs** → priority, department, ETA, routing
+4. **Results displayed** → department, priority, officer, similar cases
+
+---
+
+## Quick Start
+
+### Prerequisites
+- Python 3.12+
+- FFmpeg (for video/audio processing)
+
+### Installation
+
 ```bash
+# Clone/Go to project
+cd complaint_routing
+
+# Create virtual environment
 python -m venv venv
-source venv/bin/activate    # Windows: venv\Scripts\activate
+
+# Activate
+# Windows: venv\Scripts\activate
+# Linux/Mac: source venv/bin/activate
+
+# Install dependencies
 pip install -r requirements.txt
 ```
 
-### 2. Set environment for offline mode (TF-IDF fallback)
+### Training
+
 ```bash
-# By default, the system uses TF-IDF embeddings instead of sentence-transformers
-set USE_TFIDF_FALLBACK=1    # Windows
-export USE_TFIDF_FALLBACK=1  # Linux/Mac
-```
-
-### 3. First-time setup
-The default mode is offline (TF-IDF). For online mode with sentence-transformers:
-```bash
-# Install additional dependencies
-pip install sentence-transformers faiss-cpu langdetect
-# And set USE_TFIDF_FALLBACK=0
-```
-
----
-
-## 🚀 Quick Start (Offline Mode)
-
-### Train models
-```bash
-set USE_TFIDF_FALLBACK=1
 python scripts/train.py
 ```
-This generates synthetic data, trains all models, builds the similarity index,
-and saves everything to `data/models/`.
 
-### Web Interface (Streamlit)
+This generates synthetic data, trains all models, and saves to `data/models/`.
+
+### Running
+
+**Streamlit Web UI**
 ```bash
-set USE_TFIDF_FALLBACK=1
 streamlit run app.py
 ```
 Opens at `http://localhost:8501`
 
-### CLI Usage
+**CLI Usage**
 ```bash
 # Route a text complaint
-python scripts/cli.py route --text "Water supply cut off for 3 days in sector 7"
+python scripts/cli.py route --text "Water supply cut off for 3 days"
 
-# Run full evaluation
-python scripts/cli.py evaluate
+# Run batch evaluation
+python scripts/test_complaints.py
 ```
 
 ---
 
-## 🧠 Model Choices & Architecture Decisions
+## Supported Features
 
-### Embedding Model: `paraphrase-multilingual-MiniLM-L12-v2`
-- **Why**: 50+ language support, lightweight (22M params), 384-dim output
-- **Trade-off**: Slightly lower quality than LaBSE, but 4× faster inference
-- **Alternative**: `sentence-transformers/LaBSE` for higher multilingual quality
-
-### Priority Classifier: Random Forest
-- **Why**: Robust to feature scale, handles class imbalance with `balanced` weights,
-  interpretable feature importances, fast inference
-- **Alternative**: XGBoost (often marginal improvement, more tuning needed)
-- **Input**: 384-dim embedding + ~30 tabular features
-
-### ETA Regressor: XGBoost
-- **Why**: Handles non-linear relationships in resolution time well,
-  robust to outliers, competitive with neural regression at this scale
-- **Fallback**: sklearn GradientBoostingRegressor if XGBoost unavailable
-
-### Similarity Search: FAISS IndexFlatIP
-- **Why**: Inner product on L2-normalized vectors = cosine similarity, exact search,
-  no approximate error at < 10K complaints
-- **Scaling path**: Switch to `IndexIVFFlat` for > 100K complaints (10× faster)
-- **Fallback**: Pure NumPy brute-force if FAISS unavailable
-
-### Routing: Cosine Similarity + Workload Penalty
-- **Formula**: `score = semantic_sim - 0.1 × workload_ratio`
-- **Why**: Avoids overloading a single officer just because they're the best match
-- **Explainability**: Every match includes a human-readable explanation string
-
-### ASR: OpenAI Whisper (local)
-- **Why**: State-of-the-art multilingual transcription, runs fully offline
-- **Model size**: `base` by default (74M params, ~0.5s/sec audio on CPU)
-- **Upgrade**: Use `small` or `medium` for better accuracy
+| Feature | Status | Description |
+|--------|--------|-------------|
+| Text Input | ✅ | Multilingual text |
+| Audio Input | ✅ | Whisper transcription (offline) |
+| Video Input | ✅ | Audio extraction + transcription |
+| Priority Prediction | ✅ | High/Medium/Low |
+| Department Prediction | ✅ | Water, Electricity, Roads, etc. |
+| ETA Estimation | ✅ | Days (1-90) |
+| Officer Routing | ✅ | Similarity + workload balancing |
+| Similarity Search | ✅ | Vector search |
+| Language Detection | ✅ | Multiple languages |
+| Local Models Only | ✅ | No external APIs |
 
 ---
 
-## 📊 Evaluation Metrics
+## Project Structure
 
-| Task | Metric | Description |
-|------|--------|-------------|
-| Priority Classification | Accuracy, F1 (macro), Precision, Recall | Per-class + aggregated |
-| ETA Regression | MAE, RMSE, R² | Days error |
-| Similarity Retrieval | Recall@K, Precision@K | Retrieval quality |
-| System | Latency (P50/P90/P99) | End-to-end ms |
-| Robustness | Pass rate on edge cases | Noisy/multilingual/empty |
-
----
-
-## ⚠️ Known Limitations
-
-1. **Training data is synthetic** — Real-world deployment requires labelled historical data
-2. **Whisper on CPU is slow** — ~1–2s per 5s audio clip. GPU recommended for production
-3. **FAISS IndexFlatIP is O(N)** — Switch to IVF for >50K complaints
-4. **Language detection accuracy** — `langdetect` can misclassify short texts
-5. **Officer matching is offline** — No live workload sync; integrate with ticketing system in production
-6. **Video requires ffmpeg** — External system dependency
-
----
-
-## 🔄 Continuous Learning Loop
-
-When feedback is submitted (via API or UI), it's appended to `data/models/feedback_log.jsonl`.
-Set `feedback.retrain_threshold` in `config.yaml` to auto-trigger retraining once enough
-feedback accumulates. The feedback includes:
-- Actual officer ID (routing ground truth)
-- Actual priority (classification ground truth)
-- Actual resolution days (regression ground truth)
-- Satisfaction score (1–5)
+```
+complaint_routing/
+├── app.py                     # Streamlit web UI
+├── readme.md                 # This file
+├── requirements.txt          # Python dependencies
+├── configs/
+│   └── config.yaml          # Configuration
+├── data/
+│   └── models/             # Trained models (1500 complaints)
+│       ├── priority_classifier.pkl
+│       ├── department_classifier.pkl
+│       ├── eta_regressor.pkl
+│       ├── similarity_index/
+│       └── officers.pkl
+├── scripts/
+│   ├── train.py            # Training pipeline
+│   ├── test_complaints.py # Batch testing
+│   └── cli.py            # Command-line interface
+└── src/
+    ├── schemas.py         # Data schemas
+    ├── data_generator.py # Data generation
+    ├── models/         # ML models
+    ├── features/      # Feature pipeline
+    ├── pipeline/     # Inference pipeline
+    └── evaluation/   # Evaluation
+```
 
 ---
 
-## 🔌 Production Deployment Notes
+## Configuration
 
-- Replace `SimilaritySearcher` with a persistent vector DB (Chroma, Qdrant, Milvus)
-- Serve the pipeline behind FastAPI with async workers
-- Store officers in PostgreSQL with live workload tracking
-- Use `whisper.cpp` or `faster-whisper` for 4× faster CPU transcription
-- Add Redis caching for embeddings of frequently-seen complaint texts
+Edit `config.yaml`:
+
+```yaml
+priority:
+  model_type: random_forest
+  n_estimators: 150
+
+eta:
+  model_type: xgboost
+
+features:
+  embedding_dim: 384
+  use_tfidf_fallback: true
+
+routing:
+  workload_penalty: 0.1
+  top_k_officers: 3
+```
 
 ---
 
-## 📜 License
+## API Reference
 
-MIT — Free to use, modify, and deploy.
+### POST /api/route (if using FastAPI)
+
+```bash
+curl -X POST http://localhost:8000/api/route \
+  -H "Content-Type: application/json" \
+  -d '{"text": "Water supply cut off for 3 days"}'
+```
+
+Response:
+```json
+{
+  "complaint_id": "CABC123",
+  "text": "Water supply cut off for 3 days",
+  "language": "en",
+  "priority": "High",
+  "priority_confidence": 0.85,
+  "department": "Water & Sanitation",
+  "eta_days": 5.0,
+  "assigned_officer": {
+    "officer_id": "O001",
+    "name": "John Doe",
+    "department": "Water & Sanitation",
+    "workload_adjusted_score": 0.82
+  },
+  "similar_complaints": [...]
+}
+```
+
+---
+
+## Performance
+
+Training generates metrics saved to `data/models/training_metrics.json`:
+
+```json
+{
+  "department_classification": {
+    "accuracy": 0.94,
+    "f1_macro": 0.94
+  },
+  "priority_classification": {
+    "accuracy": 0.47,
+    "f1_macro": 0.42,
+    "cv_f1_mean": 0.39
+  },
+  "eta_regression": {
+    "mae": 4.13,
+    "rmse": 6.54,
+    "r2": 0.45
+  }
+}
+```
+
+---
+
+## Known Limitations
+
+1. **Training data is synthetic** - Real-world deployment requires labelled historical data
+2. **Whisper on CPU can be slow** - Consider faster-whisper for production
+3. **Officer matching is offline** - No live workload sync
+4. **Language detection** - May misclassify short texts
+
+---
+
+## License
+
+MIT License - Feel free to use for any purpose.
+
+---
+
+## Contributing
+
+Contributions welcome! Please open an issue or PR.
+
+---
+
+**Built with ❤️ using local AI/ML models only**

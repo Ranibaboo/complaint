@@ -35,7 +35,7 @@ class ComplaintRoutingPipeline:
         self.feature_pipeline = None
         self.priority_clf = None
         self.eta_reg = None
-        self.searcher = None
+        self.dept_clf = None
         self.officers: List = []
         self.routing_engine = None
 
@@ -52,12 +52,13 @@ class ComplaintRoutingPipeline:
         # ML models
         from src.models.ml_models import (
             PriorityClassifier, ETARegressor,
-            SimilaritySearcher, RoutingEngine
+            SimilaritySearcher, RoutingEngine, DepartmentClassifier
         )
         clf_path = os.path.join(self.models_dir, "priority_classifier.pkl")
         reg_path = os.path.join(self.models_dir, "eta_regressor.pkl")
         faiss_path = os.path.join(self.models_dir, "similarity_index")
         officers_path = os.path.join(self.models_dir, "officers.pkl")
+        dept_clf_path = os.path.join(self.models_dir, "department_classifier.pkl")
 
         if not os.path.exists(clf_path):
             raise FileNotFoundError(
@@ -68,7 +69,11 @@ class ComplaintRoutingPipeline:
         self.priority_clf = PriorityClassifier.load(clf_path)
         self.eta_reg = ETARegressor.load(reg_path)
         self.searcher = SimilaritySearcher.load(faiss_path)
-
+        
+        if os.path.exists(dept_clf_path):
+            self.dept_clf = DepartmentClassifier.load(dept_clf_path)
+            logger.info("Department classifier loaded.")
+        
         with open(officers_path, "rb") as f:
             self.officers = pickle.load(f)
 
@@ -149,21 +154,88 @@ class ComplaintRoutingPipeline:
 
         # Rule-based priority override for high-urgency keywords
         high_priority_keywords = [
-            "urgent", "emergency", "immediately", "critical", "danger", "fire",
-            "accident", "flood", "outbreak", "attack", "burst", "gas leak",
-            "collapsed", "explosion", "toxic", "epidemic", "suspected", "risk",
-            "death", "injured", "casualty", "trapped", "missing"
+            "urgent", "emergency", "immediately", "critical", "danger", "fire", "burning",
+            "accident", "accidents", "flood", "flooding", "outbreak", "attack", "burst", "gas leak",
+            "collapsed", "collapse", "explosion", "toxic", "epidemic", "suspected", "risks",
+            "death", "deaths", "injured", "injury", "casualty", "casualties", "trapped",
+            "missing", "deadly", "dangerous", "hazard", "collision", "crash", "electrocuted",
+            "sparking", "burning", "injured", "ambulance", "fire brigade",
         ]
         text_lower = text.lower()
         urgency_count = sum(1 for kw in high_priority_keywords if kw in text_lower)
         
+        # Critical keyword overrides - single match is enough for certain urgent words
+        critical_keywords = ["fire", "burning", "explosion", "gas leak", "collapsed", "trapped", "injured"]
+        has_critical = any(kw in text_lower for kw in critical_keywords)
+        
+        # Fire override
+        if "fire" in text_lower or "burning" in text_lower or "blaze" in text_lower:
+            priority_label = "High"
+            priority_confidence = max(priority_confidence, 0.90)
+        
         if urgency_count >= 2:
             priority_label = "High"
             priority_confidence = max(priority_confidence, 0.85)
-        elif urgency_count == 1 and "outbreak" in text_lower:
+        elif has_critical:
+            priority_label = "High"
+            priority_confidence = max(priority_confidence, 0.80)
+        elif urgency_count == 1 and ("accident" in text_lower or "outbreak" in text_lower):
             priority_label = "High"
             priority_confidence = max(priority_confidence, 0.75)
-
+        
+        # Low priority overrides for requests and suggestions
+        LOW_PRIORITY_KEYWORDS = [
+            "request", "suggestion", "recommend", "want to", "need to install",
+            "repaint", "dustbin", "bench", "plant more trees", "name board faded",
+            "bench please", "want", "can we get", "when will",
+            "nice to have", "could we", "should we", "please add", "install a",
+            "slightly damaged", "need repair", "need maintenance", "need replacement",
+            "can be improved", "timing can be", "faded", "needs trimming",
+        ]
+        
+        NOISE_NUISANCE_KEYWORDS = [
+            "dogs barking", "dog barking", "noise", "loud music", "party",
+            "dj", "speaker", "television", "tv", "barking dog", "nuisance",
+            "annoying", "disturbing", " disturbance", "illegal parking",
+            "hawker", "vendor", "encroachment", "illegal construction",
+            "building rules", "violation", "complaint about", "wrong doing",
+        ]
+        
+        IGNORED_KEYWORDS = [
+            "dogs barking", "dog barking", "noise pollution", "loud music",
+            "repeatedly", "same complaint", "already complained", "no action taken",
+            "ignored", "not resolved", "matter of", "same issue",
+        ]
+        
+        is_noise_nuisance = any(kw in text_lower for kw in NOISE_NUISANCE_KEYWORDS)
+        is_ignored = any(kw in text_lower for kw in IGNORED_KEYWORDS)
+        is_request = any(kw in text_lower for kw in LOW_PRIORITY_KEYWORDS)
+        
+        if is_request and urgency_count == 0:
+            priority_label = "Low"
+            priority_confidence = max(priority_confidence, 0.75)
+        
+        if is_ignored and urgency_count == 0:
+            priority_label = "Low"
+            priority_confidence = max(priority_confidence, 0.65)
+        
+        # ── Department prediction ─────────────────────────────────────
+        predicted_department = None
+        dept_confidence = 0.0
+        if self.dept_clf is not None:
+            predicted_department, dept_confidence = self.dept_clf.predict_single(text)
+        
+        # Critical keyword overrides for department
+        text_lower = text.lower()
+        if "fire" in text_lower or "burning" in text_lower or "blaze" in text_lower:
+            predicted_department = "Fire Services"
+        elif "electric" in text_lower or "wire" in text_lower or "power" in text_lower or "spark" in text_lower:
+            predicted_department = "Electricity"
+        elif "accident" in text_lower or "injured" in text_lower or "highway" in text_lower:
+            predicted_department = "Emergency Services"
+        elif "drain" in text_lower or "sewage" in text_lower or "garbage" in text_lower:
+            predicted_department = "Water & Sanitation"
+        
         # ── ETA prediction ─────────────────────────────────────────────
         eta_days = self.eta_reg.predict_single(full_features)
 
@@ -172,6 +244,7 @@ class ComplaintRoutingPipeline:
             complaint_embedding=embedding,
             officers=self.officers,
             top_k=self.config.get("routing", {}).get("top_k_officers", 3),
+            department_filter=predicted_department,
         )
 
         # ── Similarity search ──────────────────────────────────────────
@@ -201,6 +274,8 @@ class ComplaintRoutingPipeline:
             "text": cleaned_text,
             "transcript": transcript,
             "language": language,
+            "department": predicted_department,
+            "department_confidence": round(dept_confidence, 4),
             "priority": priority_label,
             "priority_confidence": round(priority_confidence, 4),
             "eta_days": round(float(eta_days), 1),

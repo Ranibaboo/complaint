@@ -34,11 +34,10 @@ class Department(str, Enum):
     ROADS = "Roads & Infrastructure"
     HEALTH = "Health Services"
     ENVIRONMENT = "Environment"
-    TAXATION = "Taxation"
+    MUNICIPAL = "Municipal Administration"
     PUBLIC_SAFETY = "Public Safety"
-    EDUCATION = "Education"
-    HOUSING = "Housing"
-    GENERAL = "General Administration"
+    FIRE = "Fire Services"
+    EMERGENCY = "Emergency Services"
 
 
 class OfficerAvailability(str, Enum):

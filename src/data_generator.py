@@ -17,22 +17,37 @@ random.seed(42)
 np.random.seed(42)
 
 # ─────────────────────────────────────────────
-# Complaint templates (multilingual)
+# Complaint templates with variations (multilingual, synonyms)
 # ─────────────────────────────────────────────
 
 COMPLAINT_TEMPLATES = {
     "Water & Sanitation": {
         "texts": [
+            # Original variations
             "The water supply has been cut off in our area for three days. Residents are suffering.",
             "There is a major pipe burst on Main Street flooding the road.",
             "Drinking water supplied to our colony is brown and smells foul.",
-            "ଆମାରେ ପାନୀ ନାଇ, ଦୟା 3 ଦିନ ରୁ ପାନୀ ଆସୁ ନାହି।",  # Odia: No water in our area, no water for 3 days
-            "हमारे इलाके में पिछले दो दिनों से पानी नहीं आ रहा है।",  # Hindi
+            # Synonyms/variations - Same meaning, different words
+            "No water supply in our locality for the past 72 hours.",
+            "Water pipeline burst on main road causing severe flooding.",
+            "Tap water is discolored and has foul odor in our apartment complex.",
+            # More variations
+            "Water main rupture in our neighborhood, road is waterlogged.",
+            "Our area has no running water since yesterday.",
+            "Tap water color is brown and smells bad since last week.",
+            "Low water pressure in our taps for past few days.",
+            "Water meter faulty resulting in huge bills.",
+            # Multilingual
+            "ଆମାରେ ପାନୀ ନାଇ, ଦୟା 3 ଦିନ ରୁ ପାନୀ ଆସୁ ନାହି।",  # Odia
+            "हमारे इलाके में पिछले दिनों से पानी नहीं आ रहा है।",  # Hindi
             "Sewage is overflowing onto the street near the market area.",
-            "Water meter readings are incorrect, bills are extremely high.",
-            "پانی کی سپلائی ہمارے علاقے میں بند ہے۔",  # Urdu
+            "Garbage pileup causing smell in residential area.",
+            "Drainage blocked near our house, water stagnates.",
+            # Formal variations
+            "We request immediate attention to water supply disruption in Sector 15.",
+            "URGENT: Water pipeline leakage reported on Street 5.",
         ],
-        "priority_weights": [0.2, 0.5, 0.3],   # Low, Med, High
+        "priority_weights": [0.2, 0.5, 0.3],
         "eta_range": (1, 14),
     },
     "Electricity": {
@@ -40,11 +55,24 @@ COMPLAINT_TEMPLATES = {
             "Power outage in sector 7 for past 6 hours with no restoration ETA.",
             "Street lights are not working on the highway, causing accidents.",
             "We are receiving extremely high voltage which damaged our appliances.",
-            "Il n'y a pas d'électricité dans notre immeuble depuis hier soir.",  # French
-            "हमारी कॉलोनी में बिजली नहीं है, लोगों को बहुत परेशानी हो रही है।",  # Hindi
-            "Transformer caught fire near residential area, immediate attention needed.",
-            "Electricity bill is doubled this month without any prior notice.",
-            "Wirings exposed near the school playground posing safety risk.",
+            # Synonyms
+            "No electricity in our colony since morning.",
+            "Road lights not functional on Highway 1, accidents reported.",
+            "Voltage fluctuation destroyed home appliances.",
+            # More variations
+            "Frequent power cuts daily in our area.",
+            "Streetlight out of order at main intersection.",
+            "Earthing issue at electric pole near park.",
+            "Transformer overheating sparks at night.",
+            "Wiring exposed near school, safety hazard.",
+            "Load shedding affecting daily life.",
+            # Multilingual
+            "हमारी कॉलोनी में बिजली नहीं है।",  # Hindi
+            "Il n'y a pas d'électricité dans notre immeuble.",  # French
+            "Electricity bill double this month without notice.",
+            "No generator backup in our area during outage.",
+            # Formal
+            "URGENT: Transformer fire reported near residential zone.",
         ],
         "priority_weights": [0.15, 0.45, 0.4],
         "eta_range": (1, 10),
@@ -54,11 +82,25 @@ COMPLAINT_TEMPLATES = {
             "Large pothole on the main road causing accidents and traffic jams.",
             "Bridge on river road is damaged and unsafe for heavy vehicles.",
             "Footpath near school is completely broken, children are at risk.",
-            "La route principale est pleine de nids-de-poule dangereux.",  # French
-            "मुख्य सड़क पर बड़े-बड़े गड्ढे हैं, कई दुर्घटनाएं हो चुकी हैं।",  # Hindi
-            "Construction debris blocking road for over two weeks.",
-            "Road signs are missing near the highway intersection.",
-            "Flood water still on road after 5 days of rain.",
+            # Synonyms
+            "Deep crater on highway causing vehicle damage.",
+            "Flyover structure cracked, unsafe for vehicles.",
+            "Pedestrian walkway damaged near educational institution.",
+            # More variations
+            "Road surface deteriorated after monsoon.",
+            "Culvert collapsed near market area.",
+            "Traffic signal not working at busy junction.",
+            "Road markings completely faded.",
+            "Speed breaker needed near hospital.",
+            "Construction material blocking lane.",
+            "Road dug up, no warning sign.",
+            # Multilingual
+            "मुख्य सड़क पर गड्ढे हैं।",  # Hindi
+            "La route a des nids-de-poule.",  # French
+            "Bridge railings missing, safety risk.",
+            "Footpath tiles broken near metro station.",
+            # Formal
+            "URGENT: Road collapse reported on NH-48.",
         ],
         "priority_weights": [0.25, 0.45, 0.3],
         "eta_range": (3, 30),
@@ -68,11 +110,24 @@ COMPLAINT_TEMPLATES = {
             "The community health center has been closed for a week with no notice.",
             "No doctors available at government hospital for emergency cases.",
             "Dengue outbreak suspected in our locality, need fumigation immediately.",
-            "Le dispensaire local est fermé depuis une semaine.",  # French
-            "सरकारी अस्पताल में डॉक्टर नहीं हैं, मरीज परेशान हैं।",  # Hindi
-            "Expired medicines being distributed at government dispensary.",
-            "Ambulance service is not responding in our area.",
-            "ہمارے علاقے میں ہیضے کی وبا پھیل رہی ہے۔",  # Urdu
+            # Synonyms
+            "Primary health center non-functional for past days.",
+            "Medical staff absent from govt hospital emergency.",
+            "Mosquito-borne disease spread feared in area.",
+            # More variations
+            "Government clinic shut without information.",
+            "No physician available at primary health center.",
+            "Stagnant water breeding mosquitoes.",
+            "Expired medicines at government dispensary.",
+            "Ambulance not reachable in our locality.",
+            "Medical camp needed in our area.",
+            # Multilingual
+            "सरकारी अस्पताल में डॉक्टर नहीं हैं।",  # Hindi
+            "Le dispensaire est fermé.",  # French
+            "Hospital waste dumped illegally nearby.",
+            "Health report pending for review.",
+            # Formal
+            "URGENT: Epidemic control needed immediately.",
         ],
         "priority_weights": [0.1, 0.4, 0.5],
         "eta_range": (1, 7),
@@ -82,22 +137,49 @@ COMPLAINT_TEMPLATES = {
             "Illegal garbage dumping near the river is causing serious pollution.",
             "Factory is releasing black smoke causing air pollution.",
             "Chemical waste being dumped into the lake by a factory.",
-            "Des déchets industriels polluent la rivière locale.",  # French
-            "कारखाने से निकलने वाला धुआं हमारे स्वास्थ्य को नुकसान पहुंचा रहा है।",  # Hindi
-            "Tree cutting in protected forest area spotted.",
-            "Noise pollution from construction site exceeds limits.",
+            # Synonyms
+            "Waste dumped in riverbed polluting water.",
+            "Factory smokestack emitting dark plumes.",
+            "Toxic industrial waste in water body.",
+            # More variations
+            "Garbage collection not done for days.",
+            "Air quality poor due to industrial smoke.",
+            "Dead fish in polluted lake.",
+            "Tree cutting in protected zone.",
+            "Noise from construction exceeding limits.",
+            "Illegal encroachment in public park.",
+            # Multilingual
+            "कारखाने का धुआं हमारे इलाके में।",  # Hindi
+            "Des déchets polluent la rivière.",  # French
+            "Hawker blocking road, causing nuisance.",
+            "Park invaded by illegal vendors.",
+            # Formal
+            "URGENT: Pollution control needed.",
         ],
         "priority_weights": [0.2, 0.5, 0.3],
         "eta_range": (2, 21),
     },
-    "Taxation": {
+    "Municipal Administration": {
         "texts": [
             "Property tax assessment is wrong, my house is classified incorrectly.",
             "Tax payment receipt not received after two months.",
-            "Double taxation notice received for same property.",
-            "La taxe foncière a été calculée incorrectement pour ma maison.",  # French
-            "मेरी संपत्ति पर गलत कर लगाया गया है।",  # Hindi
-            "GST refund not processed for past 6 months.",
+            "Building name board faded, address not visible.",
+            # Synonyms
+            "Property tax calculation seems erroneous.",
+            "Tax receipt not received despite payment.",
+            "Street signboard worn out, difficult to locate address.",
+            # More variations
+            "Tax notice discrepancy needs resolution.",
+            "GST refund pending for months.",
+            "Nameplate of building barely visible.",
+            "Park bench broken, needs replacement.",
+            "Dustbin capacity insufficient in area.",
+            "Need more public benches in park.",
+            # Multilingual
+            "मेरी संपत्ति पर गलत कर लगाया गया।",  # Hindi
+            "La taxe foncière est incorrecte.",  # French
+            "Certificate application pending since weeks.",
+            "RTI query not responded.",
         ],
         "priority_weights": [0.4, 0.45, 0.15],
         "eta_range": (5, 45),
@@ -107,25 +189,73 @@ COMPLAINT_TEMPLATES = {
             "Stray dogs attack children near the school every morning.",
             "Illegal liquor shop operating near residential area.",
             "Street crime increased significantly in our neighborhood.",
-            "Des chiens errants attaquent les passants dans notre quartier.",  # French
-            "हमारे मोहल्ले में अवैध शराब की दुकान चल रही है।",  # Hindi
-            "Suspicious activity reported near the abandoned warehouse.",
-            "CCTV cameras in public park not working for months.",
+            # Synonyms
+            "Dogs roaming attack kids walking to school.",
+            "Unauthorized alcohol shop near residential zone.",
+            "Theft incidents rose in our area.",
+            # More variations
+            "Stray animal menace near playground.",
+            "Vending without permit causing obstruction.",
+            "Vandalism reported in public park.",
+            "Suspicious individuals near school.",
+            "CCTV in area non-functional.",
+            "Street light out, feel unsafe.",
+            # Multilingual
+            "हमारे मोहल्ले में अवैध शराब।",  # Hindi
+            "Des chiens errants attaquent.",  # French
+            "Accident at intersection needs traffic cop.",
+            "Crowd gathering causing noise.",
         ],
         "priority_weights": [0.15, 0.4, 0.45],
         "eta_range": (1, 14),
     },
-    "Housing": {
+    "Fire Services": {
         "texts": [
-            "Landlord has illegally occupied common area of the building.",
-            "Government housing allotment was fraudulently transferred.",
-            "Construction of building violating safety norms.",
-            "Le propriétaire refuse de nous remettre les clés du logement.",  # French
-            "सरकारी मकान का आवंटन गलत तरीके से किया गया।",  # Hindi
-            "Encroachment on public land near our society.",
+            "Fire broke out in local market, shops are burning.",
+            "Building fire alarm triggered, no response yet.",
+            "Kitchen gas leak in residential building.",
+            # Synonyms
+            "Fire incident reported in marketplace.",
+            "Smoke detected in apartment building.",
+            "Gas cylinder leak in residential area.",
+            # More variations
+            "Electrical fire in commercial complex.",
+            "Fire extinguisher expired in building.",
+            "Burnt food causing smoke alarm.",
+            "Fire escape route blocked.",
+            "No fire drill conducted in years.",
+            # Multilingual
+            "बिल्डिंग में आग लग गई।",  # Hindi
+            "Un incendie s'est déclaré.",  # French
+            "Fire safety audit needed for building.",
+            "Smoke from nearby factory.",
         ],
-        "priority_weights": [0.3, 0.5, 0.2],
-        "eta_range": (7, 60),
+        "priority_weights": [0.05, 0.25, 0.7],
+        "eta_range": (1, 5),
+    },
+    "Emergency Services": {
+        "texts": [
+            "Serious road accident on highway, people injured.",
+            "Ambulance stuck in traffic, patient critical.",
+            "Collapse of old building, people trapped.",
+            # Synonyms
+            "Major traffic collision reported on highway.",
+            "Medical van delayed in traffic jam.",
+            "Structural collapse, casualties feared.",
+            # More variations
+            "Multi-vehicle accident on expressway.",
+            "Paramedics unreachable due to congestion.",
+            "Wall collapse incident reported.",
+            "Rescue operation needed immediately.",
+            "Casualties reported from incident.",
+            # Multilingual
+            "सड़क दुर्घटना में कई घायल।",  # Hindi
+            "Un accident de la route s'est produite.",  # French
+            "Medical emergency needs rapid response.",
+            "Victim needs immediate evacuation.",
+        ],
+        "priority_weights": [0.05, 0.2, 0.75],
+        "eta_range": (1, 3),
     },
 }
 
@@ -151,23 +281,189 @@ def generate_officers(n: int = 30) -> List[Officer]:
         name = random.choice(OFFICER_NAMES) + f" ({i+1})"
         district = random.choice(DISTRICTS)
 
+        # Detailed skill maps with expertise keywords
         skill_map = {
-            "Water & Sanitation": ["pipe repair", "water quality", "sewage management", "infrastructure"],
-            "Electricity": ["power systems", "transformer repair", "electrical safety", "grid management"],
-            "Roads & Infrastructure": ["road construction", "bridge inspection", "traffic management"],
-            "Health Services": ["public health", "epidemic control", "medical administration"],
-            "Environment": ["pollution control", "waste management", "environmental law"],
-            "Taxation": ["tax assessment", "property valuation", "financial compliance"],
-            "Public Safety": ["law enforcement", "crowd control", "security management"],
-            "Housing": ["building inspection", "land records", "housing policy"],
+            "Water & Sanitation": {
+                "skills": [
+                    "pipeline repair and maintenance",
+                    "water quality testing and treatment",
+                    "sewage system management",
+                    "infrastructure inspection",
+                    "meter reading and billing",
+                    "drainage maintenance",
+                    "water supply restoration",
+                ],
+                "expertise": [
+                    "pipe burst emergency",
+                    "low pressure issues",
+                    "water contamination",
+                    "sewage overflow",
+                    "leak detection",
+                    "tanker water supply",
+                ]
+            },
+            "Electricity": {
+                "skills": [
+                    "power system repair",
+                    "transformer maintenance",
+                    "electrical safety inspection",
+                    "grid management",
+                    "meter installation",
+                    "wire repair",
+                    "street light maintenance",
+                ],
+                "expertise": [
+                    "power outage restoration",
+                    "voltage fluctuation",
+                    "transformer failure",
+                    "electrical fire",
+                    "wire short circuit",
+                    "load shedding",
+                ]
+            },
+            "Roads & Infrastructure": {
+                "skills": [
+                    "road construction and repair",
+                    "bridge inspection",
+                    "traffic management",
+                    "pothole repair",
+                    "signage maintenance",
+                    "drainage installation",
+                    "footpath repair",
+                ],
+                "expertise": [
+                    "pothole maintenance",
+                    "road collapse",
+                    "traffic signal repair",
+                    "bridge inspection",
+                    "road flooding",
+                    "speed breaker installation",
+                ]
+            },
+            "Health Services": {
+                "skills": [
+                    "public health administration",
+                    "epidemic control",
+                    "medical facility management",
+                    "vaccination drives",
+                    "sanitation inspection",
+                    "hospital coordination",
+                    "disease surveillance",
+                ],
+                "expertise": [
+                    "disease outbreak",
+                    "mosquito control",
+                    "hospital availability",
+                    "medicine supply",
+                    "ambulance service",
+                    "health camp organization",
+                ]
+            },
+            "Environment": {
+                "skills": [
+                    "pollution control",
+                    "waste management",
+                    "environmental law enforcement",
+                    "tree preservation",
+                    "noise pollution monitoring",
+                    "illegal dumping inspection",
+                    "park maintenance",
+                ],
+                "expertise": [
+                    "air pollution",
+                    "water pollution",
+                    "illegal construction",
+                    "noise complaint",
+                    "tree cutting",
+                    "waste management",
+                ]
+            },
+            "Municipal Administration": {
+                "skills": [
+                    "tax assessment",
+                    "property valuation",
+                    "certificate issuance",
+                    "document verification",
+                    "RTI response",
+                    "grievance handling",
+                    "public inquiry",
+                ],
+                "expertise": [
+                    "property tax",
+                    "certificate verification",
+                    "application status",
+                    "document registration",
+                    "GST issues",
+                    "RTI queries",
+                ]
+            },
+            "Public Safety": {
+                "skills": [
+                    "law enforcement",
+                    "crowd control",
+                    "security management",
+                    "crime prevention",
+                    "accident response",
+                    "traffic control",
+                    "emergency response",
+                ],
+                "expertise": [
+                    "stray animal control",
+                    "theft prevention",
+                    "accident management",
+                    "illegal activities",
+                    "security audit",
+                    "crowd management",
+                ]
+            },
+            "Fire Services": {
+                "skills": [
+                    "fire fighting",
+                    "fire safety inspection",
+                    "evacuation management",
+                    "hazard assessment",
+                    "fire alarm maintenance",
+                    "gas leak control",
+                    "rescue operations",
+                ],
+                "expertise": [
+                    "building fire",
+                    "gas leak emergency",
+                    "electrical fire",
+                    "fire alarm trigger",
+                    "smoke emergency",
+                    "evacuation planning",
+                ]
+            },
+            "Emergency Services": {
+                "skills": [
+                    "emergency response",
+                    "rescue operations",
+                    "medical evacuation",
+                    "accident management",
+                    "disaster response",
+                    "first aid",
+                    "ambulance coordination",
+                ],
+                "expertise": [
+                    "road accident",
+                    "building collapse",
+                    "medical emergency",
+                    "mass casualty",
+                    "rescue operation",
+                    "emergency evacuation",
+                ]
+            },
         }
+
+        dept_skills = skill_map.get(dept_name, {"skills": ["general admin"], "expertise": ["general"]})
 
         officer = Officer(
             officer_id=f"OFF-{i+1:03d}",
             name=name,
             department=dept,
-            skills=skill_map.get(dept_name, ["administration"])[:random.randint(2, 4)],
-            expertise_keywords=skill_map.get(dept_name, ["general"])[:random.randint(2, 3)],
+            skills=random.sample(dept_skills["skills"], k=min(3, len(dept_skills["skills"]))),
+            expertise_keywords=random.sample(dept_skills["expertise"], k=min(2, len(dept_skills["expertise"]))),
             location=Location(district=district, city="Metro City", state="State"),
             availability=random.choices(
                 list(OfficerAvailability),
